@@ -11,7 +11,7 @@ RANA utilise three technologies, each covering different aspects of the framewor
 - Lua(5.1) for agent design (it compiles [luajit](http://luajit.org/) per default).
 - Qt has been used to build the user interface and graphics presentation.
 
-# License
+## License
 
 RANA is released under the [GPL-3.0](http://www.gnu.org/licenses/gpl-3.0.en.html) lincense.
 
