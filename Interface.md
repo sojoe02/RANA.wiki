@@ -1,5 +1,5 @@
 Interface something
 
-![UserInterface](https://github.com/sojoe02/RANA/raw/master/wiki/images/rana_ui_simulator.png)
+![UserInterface](https://raw.github.com/wiki/sojoe02/RANA/images/rana_ui_simulator.png)
 
-[[images/rana_ui_simulator.png|something]]
+[[images/rana_ui_simulator.png]]
