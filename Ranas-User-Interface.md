@@ -8,17 +8,17 @@ Rana's simulation control panel allows the user to setup and run a simulation. f
 1. **Event Distribution Precision**. Sets the precision level of event distribution in seconds(should be less than step precision for simulation persistance.
 2. **Step Precision**. Defines the precision level of the steps in seconds, default is 1e-3[s] which is 1000 step pr. real-time second.
 3. **Runtime**. Simulation runtime in realtime defined in seconds.
-4. **Number of agents**. Amount of main agents to load upon simulation initialization (see [[Agent Configuration, adding and removing agents using the API|AgentConfiguration]].
+4. **Number of agents**. Amount of main agents to load upon simulation initialization (see [[Agent Configuration, adding and removing agents using the API|AgentConfiguration]]).
 5. **Agent Path**. Path of the main agent file.
-6. **Load Map**. Load an 2 dimensional image and a map file (see [[The 2 dimensional map of Rana|RanaMap]].
+6. **Load Map**. Load an 2 dimensional image and a map file (see [[The 2 dimensional map of Rana|RanaMap]]).
 7. **Generate Map**. Generation of an 'empty' consisting of black pixels (RGB 0,0,0).
-8. **Map Scale**. Sets the scale of the map, which is the amount of pixels that each meter covers (see [[Setting the map scale|RanaMAP]].
+8. **Map Scale**. Sets the scale of the map, which is the amount of pixels that each meter covers (see [[Setting the map scale|RanaMAP]]).
 9. **Initialize**. Start simulation initialization, checks whether a map has been defined and the syntax of the main agents (see [[Common errors in Rana|RanaDebug]]). If the previous checks are successfull it loads up the main agents intialization function (see [[Programming your first agent|FirstAgent]]).
-10. **Run**. If the main agent initialization was successfull this will run the simulation.
-11. **Event overview**. Displays the current simulation microstep as well as the amount of both external and internal events (see [[Rana events|RanaEvents]].
+10. **Run**. If the main agent initialization was succesfull this will run the simulation.
+11. **Event overview**. Displays the current simulation microstep as well as the amount of both external and internal events (see [[Rana events|RanaEvents]]).
 12. **Clear output**. Clears the text output window (see point 15) the output window will not automatically be cleared between each simulation run.
-13. **Progress Bar**. The progress bar of the simulation which is defined as "current step/total amount of step".
+13. **Progress Bar**. The progress bar of the simulation which is defined as "current step"/"total step amount".
 14. **Delay**. The amount of microseconds the simulation should pause for between each step, this will slowdown the simulation and enable the user to see inspect the simulation live, under normal circumstances a simulation run would run far too fast for the user to see what is going on.
-15. **Simulation text output**. Agents can output html messages to the user, they will be shown here (see [[Agent API, user communication|AgentAPI]].
+15. **Simulation text output**. Agents can output html messages to the user, they will be shown here (see [[Agent API, user communication|AgentAPI]]).
 
 
