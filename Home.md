@@ -1,5 +1,4 @@
 # Overview
-[[images/rana_ui_simulation.png]]
 
 [[Interface|Interface]]
 
