@@ -2,8 +2,8 @@
 
 The user interface is split into three different panes
 
-* **Simulation**. Used setting up the simulation and starting a simulation, and simulation statistics and agent output.
-* **Live View**. Gives a graphical view of active agents and the map as the simulation is run.
+* **[Simulation](#Simulation)**. Used setting up the simulation and starting a simulation, and simulation statistics and agent output.
+* **[Live View](#Live View)**. Gives a graphical view of active agents and the map as the simulation is run.
 * **Advanced**. Allows for more advanced maps to be generated, setting the amount of execution threads and more (this is still very much a work in progress so functionality is still very limited (threading is still disabled).
 
 ##Simulation
@@ -28,6 +28,16 @@ Rana's simulation control panel allows the user to setup and run a simulation. f
 14. **Delay**. The amount of microseconds the simulation should pause for between each step, this will slowdown the simulation and enable the user to see inspect the simulation live, under normal circumstances a simulation run would run far too fast for the user to see what is going on.
 15. **Simulation text output**. Agents can output html messages to the user, they will be shown here (see [[Agent API, user communication|AgentAPI]]).
 
+##Live View
 
+The Live view pane uses the QT graphics scene to render a view of the current state of the simulation. This is only useful if a suitable delay has been set as Rana will run a simulation as fast as the hardware allows. The scene will updated approximately once every (realtime) 50[ms].
+
+[[images/rana_ui_liveview.png]]
+
+* **Agents**. Active agents are rendered as small white X with their ID displayed on the lower right. Agents can be placed and rendered outside the map (see agent #1), this is typically the case for utility agents so they will not disrupt the visuals. 
+* **Map**. The map in this scene is black with red dots on it (RGB value of 255,0,0). 
+* **Zoom**. It is possible to zoom in on a scene by using the provided slide or the mouse wheel.
+* **Pan**. The user can pan a zoomed in scene by using the left mouse button.
+* **Disable Agents**. The user can disable the displaying of agents.
 
 
