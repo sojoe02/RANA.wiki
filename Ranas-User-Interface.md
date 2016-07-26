@@ -1,6 +1,13 @@
 #Rana's simulation user interface.
 
-##The Simulation Control Panel
+The user interface is split into three different panes
+
+* **Simulation**. Used setting up the simulation and starting a simulation, and simulation statistics and agent output.
+* **Live View**. Gives a graphical view of active agents and the map as the simulation is run.
+* **Advanced**. Allows for more advanced maps to be generated, setting the amount of execution threads and more (this is still very much a work in progress so functionality is still very limited (threading is still disabled).
+
+##Simulation
+
 Rana's simulation control panel allows the user to setup and run a simulation. furthermore it allows for simulation feedback in the form of an event and time overview as well as agent text output in debug or regular mode (agents using the output library).  
 
 [[images/rana_ui_simulation.png]]
@@ -16,9 +23,11 @@ Rana's simulation control panel allows the user to setup and run a simulation. f
 9. **Initialize**. Start simulation initialization, checks whether a map has been defined and the syntax of the main agents (see [[Common errors in Rana|RanaDebug]]). If the previous checks are successfull it loads up the main agents intialization function (see [[Programming your first agent|FirstAgent]]).
 10. **Run**. If the main agent initialization was succesfull this will run the simulation.
 11. **Event overview**. Displays the current simulation microstep as well as the amount of both external and internal events (see [[Rana events|RanaEvents]]).
-12. **Clear output**. Clears the text output window (see point 15) the output window will not automatically be cleared between each simulation run.
+12. **Clear output**. Clears the text output window (see item 15) the output window will not automatically be cleared between each simulation run.
 13. **Progress Bar**. The progress bar of the simulation which is defined as "current step"/"total step amount".
 14. **Delay**. The amount of microseconds the simulation should pause for between each step, this will slowdown the simulation and enable the user to see inspect the simulation live, under normal circumstances a simulation run would run far too fast for the user to see what is going on.
 15. **Simulation text output**. Agents can output html messages to the user, they will be shown here (see [[Agent API, user communication|AgentAPI]]).
+
+
 
 
