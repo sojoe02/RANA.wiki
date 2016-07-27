@@ -42,11 +42,30 @@ end
 
 Here the agent writes as simple message to the output panel in the form of a concatenated string, in Lua concatenation is done via double punctuation. ID is a number, a static variable passed down from the simulation core.
 
-There is a number of variables being passed down from the simulation core some are considered static, meaning that they are defined by the simulation core, and the agent should never redefine them. Others are agent specific variables that can be updated dynamically by the agent (see [[]]
+There is a number of variables being passed down from the simulation core some are considered static, meaning that they are defined by the simulation core, and the agent should never redefine them. Others are agent specific variables that can be updated dynamically by the agent (see [[Advanced agent modelling|advanced-agent-modelling]] for more info.
+
+### Handling Incomming Events
+
+In order to enable the agent to deal with incomming events it must implement the _handleEvent_ function. This function is executed by the simulation core when the agent receives an event. It takes the following arguments.
+
+* **sourceX and sourceY**. The X and Y position for the origin of the event.
+* **sourceID**. The ID of agent that emitted the event.
+* **eventDescription**. The event description string (can be defined upon event emission).
+* **eventTable**. An event specific Lua table (see [[Advanced agent modelling|advanced-agent-modelling]]).
 
 ```lua
+function handleEvent(sourceX, sourceY, sourceID, eventDescription, eventTable)	
+	if eventDescription == "ping" then	
+		say("Agent: "..ID .." received a ping from: "..sourceID ..", saying: "..eventTable.msg)
+		Event.emit{targetID=sourceID, speed=343, description="pong"}
 
+	elseif eventDescription == "pong" then		
+		say("Agent: "..ID.." received a pong from agent: ".. sourceID)
+	end
+end
 ```
+
+
 
 
 
