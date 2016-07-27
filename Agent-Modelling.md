@@ -24,10 +24,12 @@ We will go through the various sections of the code for this agent and describe 
 ### Loading Lua Library.
 
 First the agent loads up the Event library, while the agent can emit events using the native C++/Lua API interface, the Event library offers a safe, simple and flexible way to emit events, as a bonus using the library will have little to impact on simulation performance.
+Then it loads the statistics library in to enable generation of random numbers.
 
 ```lua 
 -- Import valid Rana lua libraries.
 Event = require "ranalib_event"
+Stat = require "ranalib_stat"
 ```
 
 ### Agent initialization
@@ -55,6 +57,7 @@ In order to enable the agent to deal with incomming events it must implement the
 
 ```lua
 function handleEvent(sourceX, sourceY, sourceID, eventDescription, eventTable)	
+
 	if eventDescription == "ping" then	
 		say("Agent: "..ID .." received a ping from: "..sourceID ..", saying: "..eventTable.msg)
 		Event.emit{targetID=sourceID, speed=343, description="pong"}
@@ -65,8 +68,28 @@ function handleEvent(sourceX, sourceY, sourceID, eventDescription, eventTable)
 end
 ```
 
+This handle event function checks the description string of the event and does the following. 
 
+* If the event is has the description of "ping". 
+ * Sends a message to Rana's output window that writes out the message stored in the event table, we call this 'say' in Rana terminology.
+ * Emits a new event with a propagation speed of 343[ms] and a description of pong targeted at the agent that emitted the ping.
+* If the event has the description of "pong".
+ * Say that it received a pong from an agent along with that agent's ID.
 
+### Taking a step
 
+If the simulation is configured to enable agent to take a step once every millisecond (default), agents will be queried for an action 1000 times every simulated second. This 'action' is in the form of the _takeStep_ function. The step resolution for agents can be redefined individually (see [[Controlling agent precision|controlling-agent-precision]]).
+
+```lua
+function takeStep()
+
+	if Stat.randomInteger(1,1000) == 1 then
+		say("Agent:"..ID.." is emiting ping")
+	 	Event.emit{speed=343, description="ping",table={msg="I am agent "..ID}}
+	end
+end
+```
+
+When the agent is queried for a step it will retrieve a random integer between 1 and 1000 from the statistics library if the number is equal to 1 it will write a message to the output window and emit an event with a description of ping and a table holding a message for the receiver.
 
 
