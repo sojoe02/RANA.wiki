@@ -92,4 +92,15 @@ end
 
 When the agent is queried for a step it will retrieve a random integer between 1 and 1000 from the statistics library if the number is equal to 1 it will write a message to the output window and emit an event with a description of ping and a table holding a message for the receiver.
 
+### Cleaning up
+When the simulation is done with it's final step it will query all agents for their cleanUp function (if it exists). This allows agents to wrap up loose ends, such as data processing, writing data set files etc. 
+
+```lua
+function cleanUp()
+	say("Agent #: " .. ID .. " is done\n")
+end
+```
+
+Once the simulation is done this agent merely states that it is done along with it's ID.
+
 
