@@ -22,9 +22,9 @@ It is very important to note that immutability of the above variables is purely 
 
 Mutable variables are values that are design to be changed by the agent or a library. These variables will be read by the simulation core after every _step_ taken by the agent. They are also agent specific so each agent has a separate value for each of them.
 
-* **PositionX** The X position of the agent on the map.
-* **PositionY** The Y position of the agent on the map.
-* **StepMultiple** Amount of steps to skip. E.g if the step resolution is 1e-3 the agent takes 1000 steps pr. second, a StepMultiple of 1000 will set the agent step resolution to 1, and thus reduce the amount of steps taken by the agent to 1 pr second (1000 x 1e-3). A value of 0 will remove the agent from the step flow completely though it will still execute it's _handleEvent_ when it register an incomming event.
+* **PositionX**. The X position of the agent on the map.
+* **PositionY**. The Y position of the agent on the map.
+* **StepMultiple**. Amount of steps to skip. E.g if the step resolution is 1e-3 the agent takes 1000 steps pr. second, a StepMultiple of 1000 will set the agent step resolution to 1, and thus reduce the amount of steps taken by the agent to 1 pr second (1000 x 1e-3). A value of 0 will remove the agent from the step flow completely though it will still execute it's _handleEvent_ when it register an incomming event.
 
 
 
