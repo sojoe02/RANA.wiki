@@ -1,0 +1,29 @@
+#Agent Variables
+
+To expand the functionality of agents Rana has an API that greatly expands agent functionality enabling things such as movement, stopping a simulation and adding/removing agents.
+
+Furthermore agents also has a number of variables defined by the simulation core upon agent initialization. Some of these are static while others like position can be manipulated by the agents individually.
+
+## Agent Variables
+
+Two types of variables exist mutable and immutable. 
+
+
+### Immutable Variables
+
+Immutable variables are considered static and basically ensures that the agent has useful simulation specific variables, they are. 
+
+* **ID**. The id of the agent. This is a number that is unique to that agent, and helps the simulation core identify agents for event distribution and step queries. 
+* **STEP_RESOLUTION**. The step resolution of the simulation (see [[Rana's core|rana's-core]].
+* **EVENT_RESOLUTION**. The event distribution resolution of the simulation (see [[Rana's core|rana's-core]].
+* **ENV_WIDTH**. Width of the simulation environment in meters.
+* **ENV_WIDTH**. Height of the simulation environment in meters.
+
+It is very important to note that immutability of the above variables is purely contextual and not enforced by the Lua interpreter (more about immutable objects on [lua-users.org](http://lua-users.org/wiki/ImmutableObjects)). Therefor it is possible for agents to overwrite them. Overwriting them will not affect the simulation core as these variables are local copies of global static C++ values, however it will affect the lua libraries and thus course inconsistencies in agent behaviour.
+
+### Mutable Variables
+
+
+
+
+
