@@ -65,7 +65,7 @@ This handle event function checks the description string of the event and does t
 
 ## Taking a step
 
-If the simulation is configured to enable agent to take a step once every millisecond (default), agents will be queried for an action 1000 times every simulated second. This 'action' is in the form of the _takeStep_ function. The step resolution for agents can be redefined individually (see [[Controlling agent precision|controlling-agent-precision]]).
+If the simulation is configured to enable agent to take a step once every millisecond (default), agents will be queried for an action 1000 times every simulated second. This 'action' is in the form of the _takeStep_ function. The step resolution for agents can be redefined individually (see [[Agent Control|agent-control-and-api]]).
 
 ```lua
 function takeStep()
