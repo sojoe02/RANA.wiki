@@ -2,7 +2,7 @@
 
 Agents have a number of variables defined by the simulation core upon agent initialization. Some of these are static while others like position can be manipulated by the agents individually.
 
-Two types of variables exist mutable and immutable. 
+Two types of variables exist mutable and immutable. Mutable values are specific to each individual agent whereas Immutable values are simulation wide values.
 
 ## Immutable Variables
 
