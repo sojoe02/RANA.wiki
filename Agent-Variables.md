@@ -24,7 +24,7 @@ Mutable variables are values that are design to be changed by the agent or a lib
 * **PositionX**. The X position of the agent on the map.
 * **PositionY**. The Y position of the agent on the map.
 * **StepMultiple**. Amount of steps to skip. E.g if the step resolution is 1e-3 the agent takes 1000 steps pr. second, a StepMultiple of 1000 will set the agent step resolution to 1, and thus reduce the amount of steps taken by the agent to 1 pr second (1000 x 1e-3). A value of 0 will remove the agent from the step flow completely though it will still execute it's _handleEvent_ function when it registers an incomming event.
-* **MovementSpeed**. MovementSpeed of the agent if it is moving.
+* **MovementSpeed**. MovementSpeed of the agent if it is moving, the speed is in [m/s].
 * **DestinationX**. Targeted destination in the X coordinate, if this coordinate is different from 'PositionX' the agent will be moved to the 'DestinationX' coordinate.
 * **DestinationY**. Same as 'DestinationX' just in the Y coordinate.
 * **Moving**. A boolean that denotes whether or not the agent is moving
@@ -32,7 +32,7 @@ Mutable variables are values that are design to be changed by the agent or a lib
 
 ### MovementPrecision
 
-As agent positions are defined as floating point values with 64bit precision, there needs to be a thresshold for when Rana's core considers Destination to be equal to the agents Position. MovementPrecision is defined in meters, The default value is 0.01[m].
+As agent positions are defined as floating point values with 64bit precision, there needs to be a thresshold for when Rana's core considers destination X and Y to be equal to the agents Position. MovementPrecision is defined in meters, The default value is 0.01[m].
 
 
 
