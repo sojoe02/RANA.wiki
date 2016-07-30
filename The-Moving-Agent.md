@@ -14,5 +14,5 @@ function takeStep()
 		Moving = true
 	end
 end
-``` 
-[[movies/moving_agent.gif]]
+```
+[[movies/cropped_moving_agent.gif| width=400px | right]] 
