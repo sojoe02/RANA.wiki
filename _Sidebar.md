@@ -2,6 +2,8 @@
 2. [[Installation|Installing Rana]]
 3. [[Ranas User Interface|Ranas-User-Interface]]
 4. [[Agent Modelling|Agent Modelling]]
- * [[A Simple Agent|Your First Agent]]
+ * [[Your First Agent|Your First Agent]]
  * [[Agent Variables|agent-variables]]
+ * [[The Moving Agent|the-moving-agent]]
+
 
