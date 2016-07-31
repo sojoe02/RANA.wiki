@@ -1,4 +1,4 @@
-# A Simple Ping Pong agent.
+# A Simple Ping Pong agent
 
 The first agent we are going to describe here is a very simple one. It's behaviour is as follows.
 
@@ -8,7 +8,7 @@ The first agent we are going to describe here is a very simple one. It's behavio
 
 We will go through the various sections of the code for this agent and describe each one.
 
-## Loading Lua Library.
+## Using Rana Modules
 
 First the agent loads up the Event module, while the agent can emit events using the native C++/Lua API interface, the Event module offers a safe, simple and flexible way to emit events, as a bonus using the module will have little to impact on simulation performance.
 Then it loads the statistics module in to enable generation of random numbers.
