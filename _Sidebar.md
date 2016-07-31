@@ -5,6 +5,7 @@
  * [[Your First Agent|Your First Agent]]
  * [[Agent Variables|agent-variables]]
  * [[The Moving Agent|the-moving-agent]]
-5. [[Agent Libraries|agent-libraries]]
+5. 
+ *[[Agent Module Implementation|agent-module-implementation]]
 
 
