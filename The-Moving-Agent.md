@@ -4,15 +4,35 @@ Using the movement specific variables introduced in the previous [[chapter|agent
 
 ```lua
 Stat = require "ranalib_statistic"
+Speed = 5
 
 function takeStep()
 	if Moving == false then
 		--Get a set of random numbers for destination
 		DestinationX = Stat.randomInteger(1, ENV_WIDTH)
-		DestinationY = Stat.randomInteger(1, ENV_HEIGHT)		
-		Speed = 5 --set the speed to 5[m/s]
+		DestinationY = Stat.randomInteger(1, ENV_HEIGHT)
 		Moving = true
 	end
 end
 ```
 [[movies/cropped_moving_agent.gif| width=400px | right]] 
+
+As you can probably see the value of Moving can both be manipulated by the agent and the simulation core. The core will set the value for 'Moving' to false whenever either of the agents position values are different from it's destination values.
+This means that for an agent to move it will need to set a set destination value for X and/or Y and then set `Moving` to true.
+
+## Simplifying movement.
+We can make the movement agent even simpler by developing a dedicated movement library that provides the agent with a function that allows it to move at random.
+
+So we can just have the following behaviour code for the agent.
+
+```lua
+Move = require "ranalib_movement"
+
+function takeStep()
+ if ~Moving then
+  Move.toRandom()
+ end
+
+end
+```
+
