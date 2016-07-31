@@ -31,7 +31,7 @@ end
 
 Here the agent writes as simple message to the output panel in the form of a concatenated string, in Lua concatenation is done via double punctuation. ID is a number, a static variable passed down from the simulation core.
 
-There is a number of variables being passed down from the simulation core some are considered static, meaning that they are defined by the simulation core, and the agent should never redefine them. Others are agent specific variables that can be updated dynamically by the agent (see [[Advanced agent modelling|advanced-agent-modelling]] for more info.
+There is a number of variables being passed down from the simulation core some are considered static, meaning that they are defined by the simulation core, and the agent should never redefine them. Others are agent specific variables that can be updated dynamically by the agent (see [[Agent Variables|agent-variables]] for more info).
 
 ## Handling Incomming Events
 
