@@ -30,9 +30,7 @@ Move = require "ranalib_movement"
 Speed = 5
 
 function takeStep()
-	if ~Moving then
-		Move.toRandom()
-	end
+	if ~Moving then Move.toRandom()	end
 end
 ```
 
