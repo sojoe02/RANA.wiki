@@ -21,7 +21,7 @@ As you can probably see the value of Moving can both be manipulated by the agent
 This means that for an agent to move it will need to set a set destination value for X and/or Y and then set `Moving` to true.
 
 ## Simplifying Movement Code.
-We can make the movement agent even simpler by developing a dedicated movement library that provides the agent with a function that allows it to move at random.
+We can make the movement agent even simpler by developing a dedicated movement module that provides the agent with a function that allows it to move at random.
 
 So we can just have the following behaviour code for the agent, code that is both cleaner, shorter and easier to read.
 
