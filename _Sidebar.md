@@ -4,6 +4,7 @@
 4. [[Agent Modelling, Introduction|Agent-Modelling,-introduction]]
  * [[Your First Agent|Your First Agent]]
  * [[Agent Variables|agent-variables]]
-5. [[The Moving Agent|the-moving-agent]]
+ * [[The Moving Agent|the-moving-agent]]
+5. [[Agent Libraries|agent-libraries]]
 
 
