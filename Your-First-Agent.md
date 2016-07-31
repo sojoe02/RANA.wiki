@@ -10,11 +10,11 @@ We will go through the various sections of the code for this agent and describe 
 
 ## Loading Lua Library.
 
-First the agent loads up the Event library, while the agent can emit events using the native C++/Lua API interface, the Event library offers a safe, simple and flexible way to emit events, as a bonus using the library will have little to impact on simulation performance.
-Then it loads the statistics library in to enable generation of random numbers.
+First the agent loads up the Event module, while the agent can emit events using the native C++/Lua API interface, the Event module offers a safe, simple and flexible way to emit events, as a bonus using the module will have little to impact on simulation performance.
+Then it loads the statistics module in to enable generation of random numbers.
 
 ```lua 
--- Import valid Rana lua libraries.
+-- Import Rana lua modules.
 Event = require "ranalib_event"
 Stat = require "ranalib_stat"
 ```
