@@ -17,11 +17,17 @@ The move module that we used to simplify the behaviour for the randomly moving h
 * **to**. Sets a new destination of X and Y for the agent. The agent will move towards that destination.
 * **toRandom**. Same as above but instead sets a random set of destination values. 
 
-First we define the module table.
+### Module definition
+At the beginning of the module we define the module table. and at the very end of the module we return that table. All functionality of the module must reside between these two lines of code.
 
 ```lua
 local ranaLibMovement = {}
+-- All ranaLibMovement functions here
+return ranaLibMovement
 ```
+Libraries can have local variables and anonymous functions.
+
+### The Movement Function
 
 Then we write a function for general movement.
 ```lua
@@ -49,7 +55,9 @@ Move.to{y=100} --moves to position 100 in the Y plane.
 Move.to{x=100} --moves to 100 ind the X plane.
 Move.to{y=100,x=100,speed=25} --moves to 100,100 in the X,Y plane, setting the speed of movement to 25. 
 ```
-The function uses it's own library to set a new value for `Speed` rather than just setting it directly. That is because it's own `setSpeed` function does checks on the speed value to ensure that it is a valid value.
+
+### Checking Validity of Arguments
+The `to` function uses another function to set a new value for `Speed` rather than just setting it directly. That is because the `setSpeed` function performs checks on the speed value to ensure that it is valid.
 
 ```Lua
 function ranaLibMovement.setSpeed(speed)
@@ -58,30 +66,25 @@ function ranaLibMovement.setSpeed(speed)
 	end
 end
 ```
+In Lua any variable can have any type assigned to it therefor it is prudent to check whether the type provided is valid for a certain functionality.
 
+### The Move to Random Function, Using the Rana API.
 
+So this is where it get's a bit complicated. In order to provide the `toRandom` function we use Rana's API functionality for retrieving a random non floating point number.
 
-
---Moves to a valid random position on the map, movementspeed is optional.
+```Lua
 function ranaLibMovement.toRandom(speed)
 
 	local speed = speed or nil
-	ranaLibMovement.to{x=l_getRandomInteger(0,ENV_WIDTH), y=l_getRandomInteger(1,ENV_HEIGHT), speed=speed}
+	local x = l_getRandomInteger(0,ENV_WIDTH)
+	local y = l_getRandomInteger(0,ENV_WIDTH)
 
+	ranaLibMovement.to{x=x, y=y, speed=speed}
 end
-
--- Sets movement speed of the agent
--- @Param speed the speed of the agent in meters pr. second. has to have a value above 0
-function ranaLibMovement.setSpeed(speed)
-
-	if type(speed) == "number" and speed > 0 then
-		MovementSpeed = speed	
-	end
-
-end
-
-return ranaLibMovement
 ```
+
+
+
 
 
 
