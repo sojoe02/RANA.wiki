@@ -1,6 +1,6 @@
 #Agent Modules, Making Agent Modelling Easier
 
-As the [[moving agent|the-moving-agent]] example showed, agent modelling can be optimized by the implementation of function- and agent specific modules that provide generalized functionality for common functions, such as movement, emission of events.
+As the [[moving agent|the-moving-agent]] example showed, agent modelling can be optimized by the implementation of function- and agent specific modules that provide generalized functionality for common functions, such as movement and emission of events.
 Aside from general functionality modules can be implemented to provide common functionality for things such as specific animal species and/or different types of robots.
 
 Implementing general behaviour as modules also allows for error checking without polluting the agent behaviour code.
