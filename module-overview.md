@@ -17,6 +17,7 @@ Agent manipulation module, that allows for adding and removing agents and joinin
 ## Collision detection
 
 Provides the ability to check positions for the presence of agents. Collision detection is handled by a position mapping implementation seperate from the Rana core that otherwise handles movement. Only agents that has set the `GridMovement` boolean to `true`.
+As agent positions are floating point with 64 bit precision, the grid needs to be defined at a certain precision level. At scale 1 the grid considers all agent within 1 meter on the same spot. E.g one agent on 1.323,1.321 and another on 1.9,1.732 will be consider to be on the same spot. It is possible to control the scale of the grid by reinitializing the grid with a different scale, the scale must be a multiple of 10 E.g. 0.01 or 100. 
 
 |Function | Arguments | Description |
 |---------|----------|-------------|
@@ -24,7 +25,7 @@ Provides the ability to check positions for the presence of agents. Collision de
 |checkCollision | x,y| checks for collision on x,y return `true` if there is one|
 |addPosition | x,y,ID | Adds a position to the collision grid on position x,y with ID |
 |updatePosition | oldX,oldY,newX,newY,ID| Updates a position on the map, this is not needed for standard collision detection, as an agents positions on the collision grid is automatically updated if `GridMovement` is set to true |
-|reinitializeGrid| scale| Sets the precision of the collision grid, default is 1[m]. Scale is defined in meters |
+|reinitializeGrid| scale| Sets the precision of the collision grid, default is 1[m]. Scale is defined in meters. This will clear all existing positions |
 
 ## Core
 
