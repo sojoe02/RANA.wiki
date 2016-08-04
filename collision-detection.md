@@ -21,7 +21,7 @@ function initializeAgent()
 end
 ```
 
-### Map Output (500 agents):
+### Map Output (500 agents)
 [[movies/collision.gif]]
 
 ## Retrieving Collision Information
@@ -41,7 +41,7 @@ function cleanUp()
 end
 ```
 
-### Text Output:
+### Text Output
 
 ```
 agent #1 has these collisions...
