@@ -10,7 +10,7 @@ The user interface is split into three different panes
 
 Rana's simulation control panel allows the user to setup and run a simulation. furthermore it allows for simulation feedback in the form of an event and time overview as well as agent text output in debug or regular mode (agents using the output library).  
 
-[[images/rana_ui_simulation.png]]
+[[images/rana_ui_simulation.png | width=640px]]
 
 1. **Event Distribution Precision**. Sets the precision level of event distribution in seconds(should be less than step precision for simulation persistance.
 2. **Step Precision**. Defines the precision level of the steps in seconds, default is 1e-3[s] which is 1000 step pr. real-time second.
@@ -32,7 +32,7 @@ Rana's simulation control panel allows the user to setup and run a simulation. f
 
 The Live view pane uses the QT graphics scene to render a view of the current state of the simulation. This is only useful if a suitable delay has been set as Rana will run a simulation as fast as the hardware allows. The scene will updated approximately once every (realtime) 50[ms].
 
-[[images/rana_ui_liveview.png]]
+[[images/rana_ui_liveview.png | width=640px]]
 
 * **Agents**. Active agents are rendered as small white X with their ID displayed on the lower right. Agents can be placed and rendered outside the map (see agent #1), this is typically the case for utility agents so they will not disrupt the visuals. 
 * **Map**. The map in this scene is black with red dots on it (RGB value of 255,0,0). 
