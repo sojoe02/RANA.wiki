@@ -7,6 +7,8 @@ An existing bitmap can be loaded into the Simulation. It is highly recommended n
 
 ## Example.
 
-The map can be used by an agent to generate a Lake environment, this can be usefull if you have biological agents such as frogs that determines attractive calling perches by attributes in the environment E.g Natterjacks like to sit on the shore.
+The map can be used by an agent to generate a Lake environment, this can be usefull if you have biological agents such as frogs that determines attractive calling perches by attributes in the environment E.g Natterjacks like to sit on the shore. The agent can the move around the map and read the map values to determine where the shore is.
+
+
 [[images/rana_map_lake.png]]
 
