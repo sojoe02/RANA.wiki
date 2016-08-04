@@ -18,7 +18,7 @@ Agent manipulation module, that allows for adding and removing agents and joinin
 
 Provides the ability to check positions for the presence of agents. Collision detection is handled by a position mapping implementation seperate from the Rana core that otherwise handles movement. Only agents that has set the `GridMovement` boolean to `true`.
 
-As agent positions are floating point with 64 bit precision, the grid needs to be defined at a certain precision level. At scale 1 the grid considers all agent within 1 meter on the same spot. E.g one agent on 1.323,1.321 and another on 1.9,1.732 will be consider to be on the same spot. It is possible to control the scale of the grid by reinitializing the grid with a different scale, the scale must be a multiple of 10 E.g. 0.01 or 100. 
+As agent positions are floating point values with 64 bit precision, the grid needs to be defined at a certain precision level. At scale 1 the grid considers all agents within 1 meter on the same spot. E.g one agent on `1.323,1.321` and another on `1.9,1.732` will be considered to be on the same spot. It is possible to control the scale of the grid by reinitializing the grid with a different scale, the scale must be a multiple of 10 E.g. 0.01 or 100. 
 
 |Function | Arguments | Description |
 |---------|----------|-------------|
