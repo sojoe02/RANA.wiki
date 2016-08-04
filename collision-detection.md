@@ -41,7 +41,7 @@ function cleanUp()
 end
 ```
 
-### Text Output
+### Text Output:
 
 ```
 agent #1 has these collisions...
