@@ -15,7 +15,7 @@ Rana's simulation control panel allows the user to setup and run a simulation. f
 1. **Event Distribution Precision**. Sets the precision level of event distribution in seconds(should be less than step precision for simulation persistance.
 2. **Step Precision**. Defines the precision level of the steps in seconds, default is 1e-3[s] which is 1000 step pr. real-time second.
 3. **Runtime**. Simulation runtime in realtime defined in seconds.
-4. **Number of agents**. Amount of main agents to load upon simulation initialization (see [[Adding and removing agent|the-master-agent-example]]).
+4. **Number of agents**. Amount of main agents to load upon simulation initialization (see [[Using a master agent|the-master-agent-example]]).
 5. **Agent Path**. Path of the main agent file.
 6. **Load Map**. Load an 2 dimensional image and a map file (see [[The 2 dimensional map of Rana|the-map]]).
 7. **Generate Map**. Generation of an 'empty' consisting of black pixels (RGB 0,0,0).
