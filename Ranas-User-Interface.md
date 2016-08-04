@@ -26,7 +26,7 @@ Rana's simulation control panel allows the user to setup and run a simulation. f
 12. **Clear output**. Clears the text output window (see item 15) the output window will not automatically be cleared between each simulation run.
 13. **Progress Bar**. The progress bar of the simulation which is defined as "current step"/"total step amount".
 14. **Delay**. The amount of microseconds the simulation should pause for between each step, this will slowdown the simulation and enable the user to see inspect the simulation live, under normal circumstances a simulation run would run far too fast for the user to see what is going on.
-15. **Simulation text output**. Agents can output html messages to the user, they will be shown here (see [[Agent API, user communication|AgentAPI]]).
+15. **Simulation text output**. Agents can output html messages to the user interface, these messages will be shown here (see [[Agent API, output|the-rana-api]]).
 
 ##Live View
 
