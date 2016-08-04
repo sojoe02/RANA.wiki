@@ -34,4 +34,4 @@ function cleanUp()
 end
 ```
 
-Ouput: `Color at 1,1 is R:253 G:243 B:226`
+Output: `Color at 1,1 is R:253 G:243 B:226`
