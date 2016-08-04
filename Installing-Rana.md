@@ -8,7 +8,7 @@ It just requires you to unzip the install package into a premade installation di
 
 ## Compilation on Windows
 
-On Windows compilation of Rana is a rather complicated affair as involves the compilation lua or luajit and for a 64bit version it involves the compilation of MingGW and QT5. 
+On Windows compilation of Rana is a rather complicated affair as involves the compilation of lua or luajit and for a 64bit version it involves the compilation of MingGW and QT5. 
 
 # Linux 
 
