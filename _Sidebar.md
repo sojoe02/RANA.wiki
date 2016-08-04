@@ -9,7 +9,9 @@
  * [[Module Development|agent-module-implementation]]
  * [[Module Overview|module-overview]]
 6. [[The Rana API| the-rana-api]]
- * [[Collision Detection| collision-detection]]
  * [[All API functions|all-api-functions]]
+7. [[Demo Agents|Demo-agents]]
+ * [[Map Manipulation|map-manipulation]] 
+ * [[Collision Detection| collision-detection]]
 
 
