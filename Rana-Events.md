@@ -17,3 +17,4 @@ Event attributes and their description is listed below.
 |table | String |A serialized Lua table that can hold event specific data. |
 |desc | String | A descriptor string that can help agents identify event types.|
 |targetID | Unsigned Integer | Events can either be broadcast or targeted. If the targetID is 0 the event will be broadcast to all agents in the simulation.|
+|targetGroup | Unsigned Integer | Agents can attach themselves to a group via the API, events can then be targeted at certain groups|
