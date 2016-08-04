@@ -18,7 +18,8 @@ function takeStep()
 end
 ```
 
-[[movies/small_painter_agent.gif]]
+### Output:
+[[movies/painter_agent_cropped.gif]]
 
 ## Retrieving Map Color Information
 
