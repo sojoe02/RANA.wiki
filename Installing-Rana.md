@@ -2,23 +2,23 @@
 
 # Windows
 
-On windows you can just grap a pre-compiled binary from here https://github.com/sojoe02/RANA/releases. 
+You can just grap a pre-compiled binary from here https://github.com/sojoe02/RANA/releases. 
 
 It just requires you to unzip the install package into a premade installation directory.
 
 ## Compilation on Windows
 
-On windows compilation of Rana is a rather complicated affair as involves the compilation lua or luajit and for a 64bit version it involves the compilation of MingGW and QT5. 
+On Windows compilation of Rana is a rather complicated affair as involves the compilation lua or luajit and for a 64bit version it involves the compilation of MingGW and QT5. 
 
 # Linux 
 
 ## Ubuntu (and other Debian derivatives)
 
-The following procedure has been tested in a 'clean' installation of Ubuntu 16.04LTS running on Qemu.
+The following procedure has been tested on a 'clean' installation of Ubuntu 16.04LTS running on a KVM.
 
-There is currently no debian package available but Rana is easily compiled on Debian based systems 
+There is currently no Debian package available but Rana is easily compiled on Debian based systems 
 
-You can grab Ubuntu campatible release files from the release repository here https://github.com/sojoe02/RANA/releases or you can just clone the repository like this.
+You can grab Ubuntu compatible release files from the release repository here https://github.com/sojoe02/RANA/releases or you can just clone the repository like this (if you want bleeding edge).
 
 ```sh 
 git clone https://github.com/sojoe02/RANA.git
@@ -26,8 +26,8 @@ git clone https://github.com/sojoe02/RANA.git
 
 ### Installation
 
-* First You need the dependency packages `build essentials`, `libluajit-5.1-dev` and `qt5-default`. To do this we run the following command.
-* Open up your favorite terminal emulator.
+* First You need the dependency packages `build essentials`, `libluajit-5.1-dev` and `qt5-default`. To do do the following.
+* Open up your favorite terminal emulator and type in.
 ```sh
 sudo apt-get install build essentials libluajit-5.1-dev qt5-default
 ```
@@ -39,11 +39,11 @@ tar xvf <Rana.tar.gz> -C /home/<user>/<source_directory>
 ```sh
 mkdir home/<user>/Rana
 ```
-* The change to the target directory 
+* Then change to the target directory 
 ```sh 
 cd home/<user>/Rana
 ```
-* Then setup the target with `qmake`.
+* Setup the target with `qmake`.
 ```sh
 qmake /home/<user>/<source_directory> CONFIG+=release
 ```
@@ -71,12 +71,13 @@ This follows nearly the same procedure as Ubuntu, except the dependency packages
 ```sh
 pacman -S luajit qt5-base base-devel
 ```
+Rana was developed on Arch linux so it should be straight forward.
 
 ## MacOS
 
-MacOS is a bit complicated. But Rana has been installed and run on macintosh before, but there is currently no binaries available so you have to compile it yourself, by grapping a release from here https://github.com/sojoe02/RANA/releases
+MacOS is a bit complicated. But Rana has been installed and run on macintosh, there are currently no binaries available so you have to compile it yourself, by grapping a release from here https://github.com/sojoe02/RANA/releases
 
-You need the Xcode framework for compilation and debugging, and the QT5 macintosh binary.
+You need the [Xcode](https://developer.apple.com/xcode/) framework for compilation and debugging, and the QT5 macintosh binary (or whatever they call it these days) from here http://doc.qt.io/qt-5/osx.html.
 
 ###Lua
 
