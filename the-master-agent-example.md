@@ -32,7 +32,7 @@ function initializeAgent()
 end
 ```
 
-Code for the bat and pole agents can be reviewed [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_bat.lua) an [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_pole.lua).
+Code for the bat and pole agents can be reviewed [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_bat.lua) and [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_pole.lua).
 
 ## Removing the master.
 
