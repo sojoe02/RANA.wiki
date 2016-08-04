@@ -74,10 +74,9 @@ pacman -S luajit qt5-base base-devel
 
 ## MacOS
 
-MacOS is a bit complicated but Rana has been installed and run on macintosh before, but there is currently no binaries available so you have to compile it yourself.
+MacOS is a bit complicated. But Rana has been installed and run on macintosh before, but there is currently no binaries available so you have to compile it yourself, by grapping a release from here https://github.com/sojoe02/RANA/releases
 
-
-You need the Xcode framework for compilation and debugging.
+You need the Xcode framework for compilation and debugging, and the QT5 macintosh binary.
 
 ###Lua
 
