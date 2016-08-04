@@ -1,0 +1,11 @@
+# The 2 Dimensional Bitmap
+
+In Rana there is support for a Map. This map is a 2 dimensional bitmap. The map can store information by setting the pixelvalues for channel red,green and blue. It is 24 bit resolution so each channel can have a value between 0 and 255.
+By default 1 pixel is equal to 1[m], this can be changed by setting the `map scale` value in the interface. The `map scale` defines how many meters each pixel covers and is a floating point value.
+
+An existing bitmap can be loaded into the Simulation. It is highly recommended not to use compressed images as channel values can be corrupted by compression.
+
+## Example.
+
+The map can be used by an agent to generate a Lake environment, this can be usefull if you have biological agents such as frogs that determines attractive calling perches by attributes in the environment E.g Natterjacks like to sit on the shore.
+
