@@ -93,3 +93,7 @@ go to Projects, in the side panel and follow:
  Run > Run Environment > Add, then add **DYLD\_LIBRARY\_PATH**, and set it to the path of the liblua51.dylib file. 
 
 You need to do this even if Lua is statically linked.
+
+### Notes on Mac
+
+If anyone wants to help me release a binary of Rana for mac please contact me (sojoe02@gmail.com). The only reason one does not exist is because I do not have a macintosh system available to me.
