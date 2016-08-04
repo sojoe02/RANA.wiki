@@ -46,3 +46,12 @@ function takeStep()
 	Agent.removeAgent(ID)
 end
 ```
+
+## Running the Experiment
+
+Upon pressing run the experiment can be executed and the behaviour of the bat-robot can be observed.
+
+### Map Output
+
+[[movies/master.gif]]
+
