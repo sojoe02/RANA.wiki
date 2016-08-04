@@ -4,7 +4,7 @@ Rana, a multi-agent systems (MAS) simulation tool is offered as an alternative t
 
 ### History
 
-The first, and rather crude, iteration of RANA was originally concieved as part of a master thesis that sought to enable real-time multi-agent system(MAS) simulation of male frog communication in a frog chorus. RANA has, in it's current iteration, evolved into a multi-purpose simulation and modelling tool for real-time multi-agent systems.
+The first, and rather crude iteration of RANA was originally conceived as part of a master thesis that sought to enable real-time multi-agent system(MAS) simulation of male frog communication in a frog chorus. RANA has, in it's current iteration, evolved into a multi-purpose simulation and modelling tool for real-time multi-agent systems.
 
 ## Technology
 
