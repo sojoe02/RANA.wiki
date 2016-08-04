@@ -32,6 +32,8 @@ function initializeAgent()
 end
 ```
 
+Code for the bat and pole agents can be reviewed [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_bat.lua) an [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_pole.lua).
+
 ## Removing the master.
 
 Once the Master has set up the experiment, it will remove itself. Removal of agents cannot be done at event initialization due to a limitation in the engine. So removal has to be done during the step phase.
