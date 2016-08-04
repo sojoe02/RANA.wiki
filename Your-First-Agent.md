@@ -90,6 +90,6 @@ end
 
 Once the simulation is done this agent merely states that it is done along with it's ID.
 
-## Conclusion
+## Final Remarks
 
 This is basically all that is required to build a simple fully functional agent in Rana. It is not too satisactory though and in order to enable more complex behaviour one should get more familiar with Rana's API and the possibilities opened up by using Lua tables as information containers in events. 
