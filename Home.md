@@ -11,7 +11,7 @@ The first, and rather crude, iteration of RANA was originally concieved as part 
 RANA utilise three technologies, each covering different aspects of the framework.
 - C++(11) for the simulation for and agent interface.
 - Lua for agent design (either via [official Lua](https://www.lua.org) or [luaJIT](http://luajit.org/), Luajit is supported as it offers much higher performance than regular Lua).
-- Qt has been used for the user interface and graphics presentation.
+- Qt has been used for the user interface, graphics presentation and parts of API.
 
 ## License
 
