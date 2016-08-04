@@ -31,8 +31,11 @@ function initializeAgent()
 	Agent.addAgent("05_bat.lua")
 end
 ```
+Code for the bat and pole agents can be reviewed [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_bat.lua) and [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_pole.rua).
 
-Code for the bat and pole agents can be reviewed [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_bat.lua) and [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_pole.lua).
+### Initial Map
+[[images/rana_master_experiment.png]]
+
 
 ## Removing the master.
 
