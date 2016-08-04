@@ -18,7 +18,7 @@ function takeStep()
 end
 ```
 
-### Map Output:
+### Map Output
 [[movies/painter_agent_cropped.gif]]
 
 ## Retrieving Map Color Information
@@ -34,6 +34,6 @@ function cleanUp()
 end
 ```
 
-### Text Output: 
+### Text Output
 
 `Color at 1,1 is R:253 G:243 B:226`
