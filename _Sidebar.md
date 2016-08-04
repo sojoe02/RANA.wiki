@@ -1,6 +1,7 @@
 1. [[Main page, Introduction|Home]]
 2. [[Installation|Installing Rana]]
 3. [[Ranas User Interface|Ranas-User-Interface]]
+4. [[The Map | the-map]]
 4. [[Agent Modelling, Introduction|Agent-Modelling,-introduction]]
  * [[Your First Agent|Your First Agent]]
  * [[Agent Variables|agent-variables]]
