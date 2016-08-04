@@ -27,11 +27,12 @@ Mutable variables are values that are design to be changed by the agent or a lib
 * **MovementSpeed**. MovementSpeed of the agent if it is moving, the speed is in [m/s].
 * **DestinationX**. Targeted destination in the X coordinate, if this coordinate is different from 'PositionX' the agent will be moved to the 'DestinationX' coordinate.
 * **DestinationY**. Same as 'DestinationX' just in the Y coordinate.
-* **Moving**. A boolean that denotes whether or not the agent is moving
+* **Moving**. A boolean that denotes whether or not the agent is moving (default is `false`).
+* **GridMove**. Boolean, that if set to true will register the agents position in the collision detection grid (default is `false`).
 
 ### MovementPrecision
 
-As agent positions are defined as floating point values with 64bit precision, there needs to be a thresshold for when Rana's core considers destination X and Y to be equal to the agents Position. Agent movement is performed at every agent step (in the simulation core). This give rise to two imprecision factors.
+As agent positions are defined as floating point values with 64bit precision, there is thresshold for when Rana considers destination X and Y to be equal to the agents Position. Agent movement is performed at every agent step (in the simulation core). This give rise to two imprecision factors.
 
 * **Target overshoot**. Depending on the step precision of the simulation and movement speed of agent, the agent will never be able to hit the target destination precisely.
 * **Step precision**. Agent movement will for performance reasons only move in steps, so movement precision between point of origin and destination will at always be equal to step precision.
