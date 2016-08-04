@@ -4,6 +4,8 @@
 
 ## Ubuntu (and other Debian derivatives)
 
+The following procedure has been tested in a 'clean' installation of Ubuntu 16.04LTS running on Qemu.
+
 There is currently no debian package available but Rana is easily compiled on Debian based systems 
 
 You can grab Ubuntu campatible release files from the release repository here (https://github.com/sojoe02/RANA/releases) or you can just clone the repository like this.
@@ -14,7 +16,7 @@ git clone https://github.com/sojoe02/RANA.git
 
 ### Installation
 
-* First You need the following packages `build essentials`, `libluajit-5.1-dev` and `qt5-default`. To do this we run the following command.
+* First You need the dependency packages `build essentials`, `libluajit-5.1-dev` and `qt5-default`. To do this we run the following command.
 * Open up your favorite terminal emulator.
 ```sh
 sudo apt-get install build essentials libluajit-5.1-dev qt5-default
@@ -53,4 +55,9 @@ home/<user>/Rana/Rana_qt
 
 Sample agents are located in Ranas source directory under `/home/<user>/<source_directory>/lua_agents/`
 
+## Arch 
 
+This follows nearly the same procedure as Ubuntu, except the dependency packages are different. They are `luajit qt5-base base-devel`.
+```sh
+pacman -S luajit qt5-base base-devel
+```
