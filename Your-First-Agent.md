@@ -40,7 +40,7 @@ In order to enable the agent to deal with incomming events it must implement the
 * **sourceX and sourceY**. The X and Y position for the origin of the event.
 * **sourceID**. The ID of agent that emitted the event.
 * **eventDescription**. The event description string (can be defined upon event emission).
-* **eventTable**. An event specific Lua table (see [[Advanced agent modelling|advanced-agent-modelling]]).
+* **eventTable**. An event specific Lua table (see [[Events|Rana Events]]).
 
 ```lua
 function handleEvent(sourceX, sourceY, sourceID, eventDescription, eventTable)	
@@ -65,7 +65,7 @@ This handle event function checks the description string of the event and does t
 
 ## Taking a step
 
-If the simulation is configured to enable agent to take a step once every millisecond (default), agents will be queried for an action 1000 times every simulated second. This 'action' is in the form of the _takeStep_ function. The step resolution for agents can be redefined individually (see [[Agent Control|agent-control-and-api]]).
+If the simulation is configured to enable agent to take a step once every millisecond (default), agents will be queried for an action 1000 times every simulated second. This 'action' is in the form of the _takeStep_ function. The step resolution for agents can be redefined individually (see [[agent variables|agent-variables]]).
 
 ```lua
 function takeStep()
