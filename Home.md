@@ -15,7 +15,7 @@ RANA utilise three technologies, each covering different aspects of the framewor
 
 ## License
 
-Rana is released under the [GPL-3.0](http://www.gnu.org/licenses/gpl-3.0.en.html) lincense.
+Rana is released under the [GPL-3.0](http://www.gnu.org/licenses/gpl-3.0.en.html) license.
 
 
 
