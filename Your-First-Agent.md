@@ -90,6 +90,31 @@ end
 
 Once the simulation is done this agent merely states that it is done along with it's ID.
 
+## Output
+
+Simulation output for five agents randomly placed in a 200 by 200[m] environment.
+
+```
+...
+Agent:1 is emiting ping
+Agent: 4 received a ping from: 1, saying: I am agent 1
+Agent: 3 received a ping from: 1, saying: I am agent 1
+Agent: 1 received a pong from agent: 5
+Agent: 2 received a ping from: 1, saying: I am agent 1
+Agent: 5 received a ping from: 1, saying: I am agent 1
+Agent: 4 received a ping from: 1, saying: I am agent 1
+Agent: 3 received a ping from: 1, saying: I am agent 1
+Agent: 1 received a pong from agent: 5
+Agent: 2 received a ping from: 1, saying: I am agent 1
+Agent: 1 received a pong from agent: 4
+Agent: 1 received a pong from agent: 3
+Agent: 1 received a pong from agent: 2
+Agent: 1 received a pong from agent: 4
+Agent: 1 received a pong from agent: 3
+Agent: 1 received a pong from agent: 2
+...
+```
+
 ## Final Remarks
 
 This is basically all that is required to build a simple fully functional agent in Rana. It is not too satisactory though and in order to enable more complex behaviour one should get more familiar with Rana's API and the possibilities opened up by using Lua tables as information containers in events. 
