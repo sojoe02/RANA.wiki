@@ -92,7 +92,7 @@ Once the simulation is done this agent merely states that it is done along with 
 
 ## Output
 
-Simulation output for five agents randomly placed in a 200[m<sub>2</sub>] environment.
+Simulation output for five agents randomly placed in a 200[m<sup>2</sup>] environment.
 
 ```
 ...
