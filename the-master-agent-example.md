@@ -34,7 +34,7 @@ end
 Code for the bat and pole agents can be reviewed [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_bat.lua) and [here](https://github.com/sojoe02/RANA/blob/master/lua_agents/05_pole.rua).
 
 ### Initial Map
-[[images/rana_master_experiment.png]]
+[[images/rana_master_experiment.png | width = 320px]]
 
 
 ## Removing the master.
