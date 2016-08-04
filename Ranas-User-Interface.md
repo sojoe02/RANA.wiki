@@ -20,7 +20,7 @@ Rana's simulation control panel allows the user to setup and run a simulation. f
 6. **Load Map**. Load an 2 dimensional image and a map file (see [[The 2 dimensional map of Rana|the-map]]).
 7. **Generate Map**. Generation of an 'empty' consisting of black pixels (RGB 0,0,0).
 8. **Map Scale**. Sets the scale of the map, which is the amount of pixels that each meter covers (see [[Rana's map|the-map]]).
-9. **Initialize**. Start simulation initialization, checks whether a map has been defined and the syntax of the main agents (see [[Common errors in Rana|RanaDebug]]). If the previous checks are successfull it loads up the main agents intialization function (see [[Programming your first agent|FirstAgent]]).
+9. **Initialize**. Start simulation initialization, checks whether a map has been defined and the syntax of the main agents (see [[Common errors in Rana|RanaDebug]]). If the previous checks are successfull it loads up the main agents intialization function (see [[Agent modelling introduction|agent-modelling,-introduction]]).
 10. **Run**. If the main agent initialization was succesfull this will run the simulation.
 11. **Event overview**. Displays the current simulation microstep as well as the amount of both external and internal events (see [[Rana events|RanaEvents]]).
 12. **Clear output**. Clears the text output window (see item 15) the output window will not automatically be cleared between each simulation run.
