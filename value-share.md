@@ -52,12 +52,15 @@ function handleEvent(sourceX, sourceY, sourceID, eventDescription, eventTable)
 	if eventDescription == "table" then
 		local table = Shared.getTable(eventTable.index)
 		say("Agent:"..ID.." got a table with values:"..table[1]..","..table[2]..","..table[3]..","..table[4])
+	
 	elseif eventDescription == "number" then
 		local number = Shared.getNumber(eventTable.index)
 		say("Agent:"..ID.." got a number which is "..number)
+
 	elseif eventDescription == "string" then
 		local string = Shared.getString(eventTable.index)
 		say("Agent:"..ID.." got a string that says : "..string)
+
 	end
 
 end
