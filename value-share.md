@@ -62,6 +62,8 @@ end
 
 ###Output  
 ```
+...
+Agent:1 is submitting number: 1.1624314273855 to shared 
 Agent:2 got a number which is 1.1624314273855
 Agent:1 is submitting a string to shared 
 Agent:2 got a string that says : Agent 1 stored this string
@@ -69,4 +71,5 @@ Agent:1 is submitting a table to shared
 Agent:2 got a table with values:1,2,4,5
 Agent:1 is submitting number: 7.3056074856035 to shared 
 Agent:2 got a number which is 7.3056074856035
+...
 ```
