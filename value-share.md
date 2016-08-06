@@ -6,7 +6,9 @@ This is not really a realistic scenario as the agent wanting to transmit values 
 
 ## Storing the values
 
-During the agents `takestep` function it will store various types of information at random. Do note that the agent stores the last table information as a concatenated string rather than a table (faster performance).
+During the agents `takestep` function it will store various types of information at random. Do note that the agent stores the last table information as a concatenated string rather than a table (faster performance). 
+
+The agent requires `ranalib_shared` and `ranalib_event`.
 
 ```Lua
 takeStep()
@@ -35,4 +37,36 @@ takeStep()
 	end
 
 end
+```
+
+## Retrieving the values.
+
+During the `handleEvent` function other agents will retrieve the information and output the content.
+
+```Lua
+function handleEvent(sourceX, sourceY, sourceID, eventDescription, eventTable)
+
+	if eventDescription == "table" then
+		local table = Shared.getTable(eventTable.index)
+		say("Agent:"..ID.." got a table with values:"..table[1]..","..table[2]..","..table[3]..","..table[4])
+	elseif eventDescription == "number" then
+		local number = Shared.getNumber(eventTable.index)
+		say("Agent:"..ID.." got a number which is "..number)
+	elseif eventDescription == "string" then
+		local string = Shared.getString(eventTable.index)
+		say("Agent:"..ID.." got a string that says : "..string)
+	end
+
+end
+```
+
+###Output  
+```
+Agent:2 got a number which is 1.1624314273855
+Agent:1 is submitting a string to shared 
+Agent:2 got a string that says : Agent 1 stored this string
+Agent:1 is submitting a table to shared 
+Agent:2 got a table with values:1,2,4,5
+Agent:1 is submitting number: 7.3056074856035 to shared 
+Agent:2 got a number which is 7.3056074856035
 ```
