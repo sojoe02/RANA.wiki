@@ -1,4 +1,4 @@
-# Agents Demonstrating Modules
+# Agent Demonstrating Modules
 
 A number of agents have been developed to show the various features of Rana, they should serve to give an overview of what is possible to to with the current modules and API.
 
