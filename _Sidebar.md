@@ -17,5 +17,6 @@
  * [[Map Manipulation|map-manipulation]] 
  * [[Collision Detection| collision-detection]]
  * [[The Master Agent| the-master-agent]]
+ * [[Sharing Values|value-share]].
 11. [[The Event Visualization|event-visualization]]
 
