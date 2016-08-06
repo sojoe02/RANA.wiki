@@ -18,6 +18,7 @@ takeStep()
 	if Rand == 1 and ID==1 then
 	
 		index = "table"
+		say("Agent:"..ID.." is submitting a table to shared ")
 		Shared.storeTable(index, {1,2,4,5,6})
 	 	Event.emit{description="table",table={index=index}}
 
@@ -25,12 +26,14 @@ takeStep()
 		
 		index = "number"
 		local number = l_getMersenneFloat(0,10)
+		say("Agent:"..ID.." is submitting number: "..number.." to shared ") 
 		Shared.storeNumber(index, number)
 		Event.emit{description="number",table={index=index}}
 
 	elseif Rand == 3 and ID == 1 then
 
 		index = "string"
+		say("Agent:"..ID.." is submitting a string to shared ")
 		Shared.storeString(index, "Agent "..ID.." stored this string")
 		Event.emit{description="string",table="{index=\""..index.."\"}"}
 		
