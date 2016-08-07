@@ -1,0 +1,82 @@
+# The Oscillator
+
+This agent is a representation of a simple oscillator that has the following main attributes. 
+
+* **T**. Time period, that determines how long each oscillation lasts.
+* **e**. Period variance a stochastic value with a mean of 0, it is the variance of the time period.
+* **r**. A falltime, determines the time for the oscillations downward flank and thus it's peak time.
+
+## Context
+
+This oscillator agent is interested in delivering an output to the user, that allows for surveying the performance of the oscillation. Often in science animals communicating are modelled as interconnecting oscillators, therefor it is interesting in a multi-agent systems simulation to enable observation of how each individual performs.
+
+## Agent Initialization
+
+The agent will define a number of global variables that determines the oscillation period and setups the data set for the oscillation.
+
+```Lua
+-- data sets
+Olevels = {}
+step = 0
+iteration = 1
+
+-- Oscillator values:
+T = 0.500 -- Time period.
+e = 0.030 -- Period variance with mean of 0.
+r = 0.100 -- falltime.
+Tt = 0 -- active period targeted time. Peak is then equal to Tt-r
+Tn = 0 -- active period time
+peaked = false -- boolean helping with numeric resolution issues.
+
+-- Import Rana lua libraries.
+Event	= require "ranalib_event"
+Core	= require "ranalib_core"
+Stat	= require "ranalib_statistic"
+
+```
+
+The agent will input the first data point into the data table which is `0`. The total time for the first oscillation is calculated using the 'statistics' module.
+
+```Lua
+-- Init of the lua frog, function called upon initilization of the LUA auton.
+function initializeAgent()
+
+	Tt = T + Stat.randomMean(e,0)
+	table.insert(Olevels, Core.time()..",".. 0) --insert the first piece of data into data table
+	say("Oscillator agent #: " .. ID .. " has been initialized")
+end
+```
+
+## The TakeStep function
+
+The step function defines the oscillation. 
+
+* At every takeStep the agent will move the current period of the oscillation `Tn` forward by the `stepPrecision` defined in Rana.
+* The agent will then compare the current period with the oscillation period `Tt` and `r` to determine whether the current period is done or if the oscillation has peaked. The boolean check is merely there handle the numeric imprecision with `Tn` versus `Tt`.
+* At peak and new `Tt` the time of the oscillation will be stored in the data table.
+
+```Lua
+function takeStep()
+
+	Tn = Tn + STEP_RESOLUTION
+
+	if Tn >= Tt-r and peaked == false then
+		Event.emit{description="Signal"}
+		table.insert(Olevels, Core.time()..",".. 1)
+		peaked = true
+
+	end
+
+	if Tn >= Tt then 
+		Tt = T + Stat.randomMean(e, 0)
+		Tn = 0
+		table.insert(Olevels, Core.time()..",".. 0)
+		say("Oscillator #"..ID.." Emitting signal at time: ".. Core.time().."[s]")
+		peaked = false
+	end
+
+end
+```
+
+
+ 
