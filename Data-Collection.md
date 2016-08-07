@@ -6,6 +6,10 @@ This agent is a representation of a simple oscillator that has the following mai
 * **e**. Period variance a stochastic value with a mean of 0, it is the variance of the time period.
 * **r**. A falltime, determines the time for the oscillations downward flank and thus it's peak time.
 
+The nature of the oscillation can be written as the following function.
+
+[[images/oscillator_form.png|width=600px]]
+
 ## Context
 
 This oscillator agent is interested in delivering an output to the user, that allows for surveying the performance of the oscillation. Often in science animals communicating are modelled as interconnecting oscillators, therefor it is interesting in a multi-agent systems simulation to enable observation of how each individual performs.
@@ -33,7 +37,6 @@ Core	= require "ranalib_core"
 Stat	= require "ranalib_statistic"
 
 ```
-
 The agent will input the first data point into the data table which is `0`. The total time for the first oscillation is calculated using the 'statistics' module.
 
 ```Lua
@@ -114,7 +117,7 @@ The data file is then loaded up in Gnumeric[1] or any other data processing tool
 
 ### Output
 
-[[images/oscillator_plot.png]]
+[[images/oscillator_plot.png | width=600px]]
 
 
 
