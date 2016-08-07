@@ -12,7 +12,9 @@ The nature of the oscillation can be written as the following function.
 
 ## Context
 
-This oscillator agent is interested in delivering an output to the user, that allows for surveying the performance of the oscillation. Often in science animals communicating are modelled as interconnecting oscillators, therefor it is interesting in a multi-agent systems simulation to enable observation of how each individual performs.
+This oscillator agent is interested in delivering an output to the user that allows for surveying the nature of the oscillation. 
+ 
+Often in science animals communicating are modelled as interconnecting oscillators, therefore it is interesting in a multi-agent systems simulation to enable observation of how each individual performs.
 
 ## Agent Initialization
 
@@ -118,6 +120,12 @@ The data file is then loaded up in Gnumeric[1] or any other data processing tool
 ### Output
 
 [[images/oscillator_plot.png | width=600px]]
+
+## Final Remarks
+
+This is an example of how the agent can collect data on it's own performance and store it for post-processing by other tools.
+
+In more complex scenarios with many active agents it might be more prudent to actually design data collecting agents that either intercepts broadcast events (like microphones) or let each agent collect data and transmit it via events to the data collector that can then perform the appropriate analysis.
 
 
 
