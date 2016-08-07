@@ -3,8 +3,8 @@
 This agent is a representation of a simple oscillator that has the following main attributes. 
 
 * **T**. Time period, that determines how long each oscillation lasts.
-* **e**. Period variance a stochastic value with a mean of 0, it is the variance of the time period.
-* **r**. A falltime, determines the time for the oscillations downward flank and thus it's peak time.
+* **e**. Variance, a stochastic value with a mean of 0, it is the variance of the time period.
+* **r**. Fall-time, determines the time for the oscillations downward flank and thus it's peak time.
 
 The nature of the oscillation can be written as the following function.
 
@@ -18,10 +18,10 @@ Often in science animals communicating are modelled as interconnecting oscillato
 
 ## Agent Initialization
 
-The agent will define a number of global variables that determines the oscillation period and setups the data set for the oscillation.
+The agent will define a number of global variables that determines the oscillation period and setup the data set for the oscillation.
 
 ```Lua
--- data sets
+-- data set
 Olevels = {}
 iteration = 1
 
@@ -119,6 +119,8 @@ The data file is then loaded up in Gnumeric[[1](#myfootnote1)] or any other data
 
 ### Output
 
+The oscillation data plot from Gnumeric.
+
 [[images/oscillator_plot.png | width=600px]]
 
 ## Final Remarks
@@ -126,8 +128,5 @@ The data file is then loaded up in Gnumeric[[1](#myfootnote1)] or any other data
 This is an example of how the agent can collect data on it's own performance and store it for post-processing by other tools.
 
 In more complex scenarios with many active agents it might be more prudent to actually design data collecting agents that either intercepts broadcast events (like microphones) or let each agent collect data and transmit it via events to the data collector that can then perform the appropriate analysis.
-
-
-
 
  <a name="myfootnote1">[1]</a> http://www.gnumeric.org/
