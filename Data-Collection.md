@@ -115,7 +115,7 @@ end
 
 ## Data Postprocessing
 
-The data file is then loaded up in Gnumeric[1](#myfootnote1) or any other data processing tool (Excel, R etc.).
+The data file is then loaded up in Gnumeric[[1](#myfootnote1)] or any other data processing tool (Excel, R etc.).
 
 ### Output
 
