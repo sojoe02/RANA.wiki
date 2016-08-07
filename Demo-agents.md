@@ -6,3 +6,4 @@ A number of agents have been developed to show the various features of Rana, the
 * [[Collision Detection|collision-detection]]. An agent that travels from some random position on the map towards a goal and reads all agents at the goal position when it's done.
 * [[Using a Master Agent|the-master-agent]]. A demonstration of how multiple types of agents can be initialized in a simulation.
 * [[Sharing Values|value-share]]. One agent will at random send events with a key for a stored random number, a string or a table, other agents will retrieve the shared values with the information contained in the events.
+* [[Data Collection and Processing|Data Collection]]
