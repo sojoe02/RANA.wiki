@@ -46,7 +46,7 @@ function initializeAgent()
 end
 ```
 
-## The TakeStep function
+## The TakeStep Function
 
 The step function defines the oscillation. 
 
@@ -77,22 +77,40 @@ function takeStep()
 end
 ```
 
+The agent will emit a signal event when it peaks, and write out the time of the signal (the floating precision is determined by the step precision).
+
+### Output
+```
+Oscillator #1 Emitting signal at time: 0.473[s]
+Oscillator #1 Emitting signal at time: 0.992[s]
+Oscillator #1 Emitting signal at time: 1.464[s]
+Oscillator #1 Emitting signal at time: 1.959[s]
+Oscillator #1 Emitting signal at time: 2.458[s]
+Oscillator #1 Emitting signal at time: 2.941[s]
+...
+```
+
 ## CleanUp, Writing the Data Table to a File.
 
-The data table will be written to a comma seperated file. with `iteration`, `time` and `oscillation level`.
+The data table will be written to a comma seperated file in columns containing `iteration`, `time` and `oscillation level`.
+
 ```Lua
 function cleanUp()
 	if ID == 1 then
 	--Write the oscillation data to a csv file.
-		file = io.open("02_data"..ID..".csv", "w")
+		file = io.open("data"..ID..".csv", "w")
 		for i,v in pairs(Olevels) do
 			file:write(i..","..v.."\n")
 		end
 		file:close()
 	end
-	l_debug("Agent #: " .. ID .. " is done\n")
+	say("Agent #: " .. ID .. " is done\n")
 end
 ```
+
+## Data Postprocessing
+
+The data file is then loaded up in Gnumeric[1] or any other data processing tool (Excel, R etc.)
 
 
 
