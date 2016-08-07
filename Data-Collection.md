@@ -1,4 +1,4 @@
-# The Oscillator
+# The Oscillator, Collecting Data
 
 This agent is a representation of a simple oscillator that has the following main attributes. 
 
