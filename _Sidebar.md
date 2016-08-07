@@ -18,5 +18,6 @@
  * [[Collision Detection| collision-detection]]
  * [[The Master Agent| the-master-agent]]
  * [[Sharing Values|value-share]]
+ * [[Collecting and Storing Data|Data Collection]]
 11. [[The Event Visualization|event-visualization]]
 
