@@ -17,7 +17,6 @@ The agent will define a number of global variables that determines the oscillati
 ```Lua
 -- data sets
 Olevels = {}
-step = 0
 iteration = 1
 
 -- Oscillator values:
@@ -77,6 +76,24 @@ function takeStep()
 
 end
 ```
+
+## CleanUp, Writing the Data Table to a File.
+
+The data table will be written to a comma seperated file. with `iteration`, `time` and `oscillation level`.
+```Lua
+function cleanUp()
+	if ID == 1 then
+	--Write the oscillation data to a csv file.
+		file = io.open("02_data"..ID..".csv", "w")
+		for i,v in pairs(Olevels) do
+			file:write(i..","..v.."\n")
+		end
+		file:close()
+	end
+	l_debug("Agent #: " .. ID .. " is done\n")
+end
+```
+
 
 
  
