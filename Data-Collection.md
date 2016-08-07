@@ -97,7 +97,7 @@ Oscillator #1 Emitting signal at time: 2.941[s]
 
 ## CleanUp, Writing the Data Table to a File.
 
-The data table will be written to a comma seperated file in columns containing `iteration`, `time` and `oscillation level`.
+The data table will be written to a comma separated file in columns containing `iteration`, `time` and `oscillation level`.
 
 ```Lua
 function cleanUp()
@@ -115,7 +115,7 @@ end
 
 ## Data Postprocessing
 
-The data file is then loaded up in Gnumeric[1] or any other data processing tool (Excel, R etc.).
+The data file is then loaded up in Gnumeric[1](#myfootnote1) or any other data processing tool (Excel, R etc.).
 
 ### Output
 
@@ -130,4 +130,4 @@ In more complex scenarios with many active agents it might be more prudent to ac
 
 
 
- [1] http://www.gnumeric.org/
+ <a name="myfootnote1">[1]</a> http://www.gnumeric.org/
