@@ -110,8 +110,13 @@ end
 
 ## Data Postprocessing
 
-The data file is then loaded up in Gnumeric[1] or any other data processing tool (Excel, R etc.)
+The data file is then loaded up in Gnumeric[1] or any other data processing tool (Excel, R etc.).
+
+### Output
+
+[[images/oscillator_plot.png]]
 
 
 
- 
+
+ [1] http://www.gnumeric.org/
