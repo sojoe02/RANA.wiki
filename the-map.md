@@ -11,7 +11,7 @@ The map can be used by an agent to generate a Lake environment, this can be usef
 
 [[images/rana_map_lake.png]]
 
-To see an example of an agent that manipulates the map and reads information from it see [[map manipulation agent|map-manipulation]]
+To see an example of an agent that manipulates the map and reads information from it see [[map manipulation agent|map-manipulation width=400px]]
 
 
 
