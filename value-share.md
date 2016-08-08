@@ -8,7 +8,7 @@ It is not really a realistic scenario as the agent wanting to transmit values co
 
 During the agents `takestep` function it will store various types of information at random. Do note that the agent stores the last table information as a concatenated string rather than a table (faster performance). 
 
-The agent requires `ranalib_shared` and `ranalib_event`.
+The agent requires `ranalib_shared`, `ranalib_statistic` and `ranalib_event`.
 
 ```Lua
 takeStep()
