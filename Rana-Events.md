@@ -11,7 +11,7 @@ Event attributes and their description is listed below.
 |Attribute	|Type		|Description |
 |:-----------|:------------|:------------|
 |id| 	Unsigned Integer |Event identifier, a runtime unique integer ID is provided via the simulation core.|
-|propagationSpeed| Unsigned Integer|The speed the event propagates at in meters pr. second(m/s). Other agents will not perceive/receive the event until it has propagated to their position. PropagationSpeed of 0 is equal to instant propagation|
+|propagationSpeed| Unsigned Integer|The speed the event propagates at in meters pr. second. Other agents will not perceive/receive the event until it has propagated to their position. A PropagationSpeed of 0 is equal to instant propagation|
 |posX | Unsigned Float|The X coordinate the event originates from.|:
 |posY | Unsigned Float|The Y coordinate the event originates from.|
 |table | String |A serialized Lua table that can hold event specific data. |
