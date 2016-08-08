@@ -13,7 +13,7 @@ The agent requires `ranalib_shared` and `ranalib_event`.
 ```Lua
 takeStep()
 
-	local Rand = l_getMersenneInteger(1,1000)
+	local Rand = Stat.randomInteger(1,1000)
 	local index
 	if Rand == 1 and ID==1 then
 	
