@@ -2,7 +2,7 @@
 
 Agent with ID 1, will at random times transmit events containing keys for shared values of type table,string or number. This is a short demonstration of how values can be shared across agents using the central register. 
 
-It is not really a realistic scenario as the agent wanting to transmit values could just contain that information in the events themselves. However in more complex scenarios it would be likely that a multiple points of information could be shared using this method or register key could be pre-programmed, and not shared via events.
+It is not really a realistic scenario as the agent wanting to transmit the data can just contain that data in the events themselves. However in more complex scenarios it would be likely that a multiple points of information could be shared using this method or register key could be pre-programmed, and not shared via events.
 
 ## Storing the values
 
