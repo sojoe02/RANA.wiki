@@ -25,7 +25,7 @@ takeStep()
 	elseif Rand == 2 and ID==1 then
 		
 		index = "number"
-		local number = l_getMersenneFloat(0,10)
+		local number = Stat.randomInteger(0,10)
 		say("Agent:"..ID.." is submitting number: "..number.." to shared ") 
 		Shared.storeNumber(index, number)
 		Event.emit{description="number",table={index=index}}
