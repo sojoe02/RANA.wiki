@@ -1,4 +1,4 @@
-# The 2 Dimensional Bitmap
+# The 2 Dimensional Map
 
 In Rana there is support for a Map. This map is a 2 dimensional bitmap. The map can store information by setting the pixelvalues for channel red,green and blue. It is 24 bit resolution so each channel can have a value between 0 and 255.
 By default 1 pixel is equal to 1[m], this can be changed by setting the `map scale` value in the interface. The `map scale` defines how many meters each pixel covers and is a floating point value.
