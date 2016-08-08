@@ -10,8 +10,8 @@ We will go through the various sections of the code for this agent and describe 
 
 ## Using Rana Modules
 
-First the agent loads up the Event module, while the agent can emit events using the native C++/Lua API interface, the Event module offers a safe, simple and flexible way to emit events, as a bonus using the module will have little to impact on simulation performance.
-Then it loads the statistics module in to enable generation of random numbers.
+First the agent loads up the Event module, while the agent can emit events using the native C++/Lua API interface, the Event module offers a safe, simple and flexible way to emit events, using the module will have little to no impact on simulation performance.
+The agent also loads up the statistics module in to enable generation of random numbers.
 
 ```lua 
 -- Import Rana lua modules.
@@ -21,7 +21,7 @@ Stat = require "ranalib_statistic"
 
 ## Agent initialization
 
-Here we have the first function for the agent. The syntax is standard lua, all function definitions and control statements start with the command and concludes with end.
+Here we have the first function for the agent. The syntax is standard Lua, all function definitions and control statements start with the `command` and concludes with `end`.
 
 ```lua
 function initializeAgent()
@@ -29,13 +29,13 @@ function initializeAgent()
 end
 ```
 
-Here the agent writes as simple message to the output panel in the form of a concatenated string, in Lua concatenation is done via double punctuation. ID is a number, a static variable passed down from the simulation core.
+Here the agent writes as simple message to the output panel in the form of a concatenated string, in Lua concatenation is done via double punctuation. ID is a the agents run time unique id, it is a static variable passed down from the simulation core.
 
-There is a number of variables being passed down from the simulation core some are considered static, meaning that they are defined by the simulation core, and the agent should never redefine them. Others are agent specific variables that can be updated dynamically by the agent (see [[Agent Variables|agent-variables]] for more info).
+There is a number of variables being passed down from the simulation core some are considered static, meaning that they are defined by the simulation core, and the agent should never redefine them. Others are agent specific variables that can be updated dynamically by the agent (see [[Agent Variables|agent-variables]] for more information).
 
 ## Handling Incomming Events
 
-In order to enable the agent to deal with incomming events it must implement the _handleEvent_ function. This function is executed by the simulation core when the agent receives an event. It takes the following arguments.
+In order to enable the agent to deal with incomming events it must implement the `handleEvent` function. This function is executed by the simulation core when the agent receives an event. It is called with the following arguments.
 
 * **sourceX and sourceY**. The X and Y position for the origin of the event.
 * **sourceID**. The ID of agent that emitted the event.
@@ -55,17 +55,17 @@ function handleEvent(sourceX, sourceY, sourceID, eventDescription, eventTable)
 end
 ```
 
-This handle event function checks the description string of the event and does the following. 
+This particular handle event function checks the description string of the event and does the following. 
 
-* If the event is has the description of "ping". 
+* If the event has the description of "ping". 
  * Sends a message to Rana's output window that writes out the message stored in the event table, we call this 'say' in Rana terminology.
- * Emits a new event with a propagation speed of 343[ms] and a description of pong targeted at the agent that emitted the ping.
+ * Emits a new event with a propagation speed of 343[ms] and a description of "pong" targeted at the agent that emitted the ping.
 * If the event has the description of "pong".
- * Say that it received a pong from an agent along with that agent's ID.
+ * Say that it received a "pong" from an agent along with that agent's ID.
 
 ## Taking a step
 
-If the simulation is configured to enable agent to take a step once every millisecond (default), agents will be queried for an action 1000 times every simulated second. This 'action' is in the form of the _takeStep_ function. The step resolution for agents can be redefined individually (see [[agent variables|agent-variables]]).
+If the simulation is configured to enable the agent to take a step once every millisecond (default), agents will be queried for an action 1000 times every simulated second. This 'action' is in the form of the `takeStep` function. The step resolution for agents can be redefined individually (see [[agent variables|agent-variables]]).
 
 ```lua
 function takeStep()
@@ -117,4 +117,4 @@ Agent: 1 received a pong from agent: 2
 
 ## Final Remarks
 
-This is basically all that is required to build a simple fully functional agent in Rana. It is not too satisactory though and in order to enable more complex behaviour one should get more familiar with Rana's API and the possibilities opened up by using Lua tables as information containers in events. 
+This is basically all that is required to build a simple fully functional agent in Rana. It is not too satisfactory though and in order to enable more complex behavior one should get more familiar with Rana's API and the possibilities opened up by using Lua tables as information containers in events. 
