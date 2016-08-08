@@ -16,7 +16,7 @@ Then it loads the statistics module in to enable generation of random numbers.
 ```lua 
 -- Import Rana lua modules.
 Event = require "ranalib_event"
-Stat = require "ranalib_stat"
+Stat = require "ranalib_statistic"
 ```
 
 ## Agent initialization
