@@ -8,7 +8,7 @@ There are two layers of API, one in which the API interacts directly with the co
 
 ## The API and Modules
 
-Below is an illustration of how the various modules and API are connected to offer various functionality for the agents. Most of the current modules are inter-connected with the API while on, the utility module that handles lua table serialization does not need API interaction.
+Below is an illustration of how the various modules and API are connected to offer various functionality for the agents. Most of the current modules are inter-connected with the API or the core, however the utility module that handles Lua table serialization does not need API interaction.
 
 [[/images/Diag_Rana_API.png]]
 
