@@ -9,16 +9,16 @@ Two types of variables exist mutable and immutable. Mutable values are specific 
 Immutable variables are considered static and basically ensures that the agent has useful simulation specific variables, they are. 
 
 * **ID**. The id of the agent. This is a number that is unique to that agent, and helps the simulation core identify agents for event distribution and step queries. 
-* **STEP_RESOLUTION**. The step resolution of the simulation (see [[Rana's core|rana's-core]].
-* **EVENT_RESOLUTION**. The event distribution resolution of the simulation (see [[Rana's core|rana's-core]].
+* **STEP_RESOLUTION**. The step resolution of the simulation.
+* **EVENT_RESOLUTION**. The event distribution resolution of the simulation.
 * **ENV_WIDTH**. Width of the simulation environment in meters.
 * **ENV_WIDTH**. Height of the simulation environment in meters.
 
-It is very important to note that immutability of the above variables is purely contextual and not enforced by the Lua interpreter (more about immutable objects on [lua-users.org](http://lua-users.org/wiki/ImmutableObjects)). Therefor it is possible for agents to overwrite them. Overwriting them will not affect the simulation core as these variables are local copies of global static C++ values, however it will affect the Lua libraries and thus coause inconsistencies in agent behaviour.
+It is very important to note that immutability of the above variables is purely contextual and not enforced by the Lua interpreter (more about immutable objects on [lua-users.org](http://lua-users.org/wiki/ImmutableObjects)). So it is possible for agents to overwrite them, overwriting them will not affect the simulation core as these variables are local copies of global static C++ values, however it will affect the Lua modules and thus it can cause inconsistencies in agent behavior.
 
 ## Mutable Variables
 
-Mutable variables are values that are design to be changed by the agent or a library. These variables will be read by the simulation core after every _step_ taken by the agent. They are also agent specific so each agent has a separate value for each of them.
+Mutable variables are values that are designed to be changed by the agent or a module. These variables will be read by the simulation core after every step taken by the agent. They are also agent specific so each agent has a separate value for each of them.
 
 
 * **PositionX**. The X position of the agent on the map.
@@ -30,7 +30,7 @@ Mutable variables are values that are design to be changed by the agent or a lib
 * **Moving**. A boolean that denotes whether or not the agent is moving (default is `false`).
 * **GridMove**. Boolean, that if set to true will register the agents position in the collision detection grid (default is `false`).
 
-### MovementPrecision
+### Movement Precision
 
 As agent positions are defined as floating point values with 64bit precision, there is thresshold for when Rana considers destination X and Y to be equal to the agents Position. Agent movement is performed at every agent step (in the simulation core). This give rise to two imprecision factors.
 
