@@ -30,7 +30,6 @@ So we can just have the following behaviour code for the agent, code that is bot
 
 ```lua
 Move = require "ranalib_movement"
-Speed = 5
 
 function takeStep()
 	if Moving ~= true then Move.toRandom()	end
