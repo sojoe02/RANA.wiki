@@ -12,7 +12,8 @@ Agent manipulation module, that allows for adding and removing agents and joinin
 |removeAgent |_ID_| Removes the agent with the given _ID_ if it exists. Returns true if successful|
 |joinGroup| _groupID_| Add this agent to an event group, if the group does not exist a new one will be made |
 |leaveGroup| _groupID_| remove this agent from an event group. Returns true if successful and false if the agent is not member of that group |
-|setStepMultiple | _multiple_ | Defines the `StepMultiple` variable with error checks. Returns true if successful. 
+|setStepMultiple | _multiple_ | Defines the `StepMultiple` variable with error checks. Returns true if successful. |
+|changeColor|optionTable{id=ID,r=0,g=0,b=0,alpha=255| changes the color of an agent e.g `Agent.changeColor{r=255,g=123}`|
 
 ## Collision detection
 
