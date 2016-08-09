@@ -8,4 +8,4 @@ A number of agents have been developed to show the various features of Rana, the
 * [[Sharing Values|value-share]]. One agent will at random send events with a key for a stored random number, a string or a table, other agents will retrieve the shared values with the information contained in the events.
 * [[Data Collection|Data Collection]]. An agent will act as an oscillator and store data-points of the oscillation. It will on `cleanUp` write the data to a comma separated file for post-processing.
 
-All of the agents in this part are included in some form in the `lua_agents` subdirectory of Rana.
+All of the agents in this part are included in the `lua_agents` subdirectory of Rana.
