@@ -39,7 +39,7 @@ Code for the bat and pole agents can be reviewed [here](https://github.com/sojoe
 
 ## Removing the master.
 
-Once the Master has set up the experiment, it will remove itself. Removal of agents cannot be done at event initialization due to a limitation in the engine. So removal has to be done during the step phase. An agent can remove itself.
+Once the Master has set up the experiment, it will remove itself. Removal of agents cannot be done at agent initialization due to a limitation in the engine. So removal has to be done during the step phase. An agent can remove itself.
 
 ```Lua
 function takeStep()
