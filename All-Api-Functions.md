@@ -64,5 +64,12 @@ These functions have been developed to be called directly by the agent, no modul
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
 |**l_stopSimulation**	|| Tells the simulation core to stop the current simulation when the next macroStep is done|
-|**l_addAgent** |*x,y,z,path,filename* | Adds a new agent at a given *x,y* and *z* position using *path* and *filename*, the simulation will stop with a warning if the agent source cannot be found. Returns the id of the new agent|
-|**l_removeAgent** | *id* | Removes agent with *id*. Returns true or false depending on whether removal is successful. This will also clear the Agent from the collision table| 
+
+
+###Agent Manipulation
+
+|Function		|Arguments	|Description		|
+|:-----------------------|:-------------|:----------------------|
+|**l_addAgent** |`x,y,z,path,filename` | Adds a new agent at a given *x,y* and *z* position using *path* and *filename*, the simulation will stop with a warning if the agent source cannot be found. Returns the id of the new agent|
+|**l_removeAgent** | `id` | Removes agent with *id*. Returns true or false depending on whether removal is successful. This will also clear the Agent from the collision table| 
+|**l_changeAgentColor** | `id,r,g,b,alpha`| changes the color of the graphic representation of the agent |
