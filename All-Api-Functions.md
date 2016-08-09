@@ -4,7 +4,7 @@ Below is a listing of all the API functions available in Rana.
 
 ##Output
 
-These functions have been developed to be called directly by the agent, no module is needed.
+These functions have are designed to be called directly by the agent, no module is needed.
 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
@@ -66,7 +66,7 @@ These functions have been developed to be called directly by the agent, no modul
 |**l_stopSimulation**	|| Tells the simulation core to stop the current simulation when the next macroStep is done|
 
 
-###Agent Manipulation
+##Agent Manipulation
 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
