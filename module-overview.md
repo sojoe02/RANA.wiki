@@ -44,7 +44,7 @@ Module for event distribution (Module name `ranalib_event`).
 
 |Function | Arguments | Description |
 |---------|----------|-------------|
-|emit | option table with _speed, description, table, targetID and targetGroup_| Emission of events with dynamic arguments. E.g `Event.emit{speed=343, targetID=1,description="foo"}`|
+|emit | optionTable {speed, description="event", table, targetID and targetGroup} | Emission of events with dynamic arguments. E.g `Event.emit{speed=343, targetID=1,description="foo"}`|
 
 The table argument can either be a string representation of a Lua table or a lua Table. To optimize performance it is best to initialize event tables if simulation performance is important.
 
