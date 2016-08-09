@@ -8,12 +8,12 @@ Agent manipulation module, that allows for adding and removing agents and joinin
 
 |Function | Arguments | Description |
 |---|---|---| 
-|addAgent | _path, positionX, positionY_ | Adds an agent, with the given path, the path is relative. If no position X or Y is given a random position will set for the new agent. Returns the ID of the new agent|
-|removeAgent |_ID_| Removes the agent with the given _ID_ if it exists. Returns true if successful|
-|joinGroup| _groupID_| Add this agent to an event group, if the group does not exist a new one will be made |
-|leaveGroup| _groupID_| remove this agent from an event group. Returns true if successful and false if the agent is not member of that group |
-|setStepMultiple | _multiple_ | Defines the `StepMultiple` variable with error checks. Returns true if successful. |
-|changeColor|optionTable {id=ID,r=0,g=0,b=0,alpha=255| changes the color of an agent e.g `Agent.changeColor{r=255,g=123}`, returns a boolean denoting whether the color values are valid or not|
+|addAgent | `path, positionX, positionY` | Adds an agent, with the given path, the path is relative. If no position X or Y is given a random position will set for the new agent. Returns the ID of the new agent|
+|removeAgent |`ID`| Removes the agent with the given `ID` if it exists. Returns true if successful|
+|joinGroup| `groupID`| Add this agent to an event group, if the group does not exist a new one will be made |
+|leaveGroup| `groupID`| remove this agent from an event group. Returns true if successful and false if the agent is not member of that group |
+|setStepMultiple | `multiple` | Defines the `StepMultiple` variable with error checks. Returns true if successful. |
+|changeColor|optionTable `{id=ID,r=0,g=0,b=0,alpha=255}`| changes the color of an agent e.g `Agent.changeColor{r=255,g=123}`, returns a boolean denoting whether the color values are valid or not|
 
 ## Collision detection
 
@@ -23,11 +23,11 @@ As agent positions are floating point values with 64 bit precision, the grid nee
 
 |Function | Arguments | Description |
 |---------|----------|-------------|
-|checkPosition| x, y| checks whether there are any agent on x,y and returns a table with agent ID's present on the x,y position. If the agent checks it's own position it will get it's own Id back along with other agents present|
-|checkCollision | x,y| checks for collision on x,y return `true` if there is one|
-|addPosition | x,y,ID | Adds a position to the collision grid on position x,y with ID |
-|updatePosition | oldX,oldY,newX,newY,ID| Updates a position on the map, this is not needed for standard collision detection, as an agents positions on the collision grid is automatically updated if `GridMovement` is set to true |
-|reinitializeGrid| scale| Sets the precision of the collision grid, default is 1[m]. Scale is defined in meters. This will clear all existing positions |
+|checkPosition| `x, y` | checks whether there are any agent on `x,y` and returns a table with agent IDs present on the `x,y` position. If the agent checks it's own position it will get it's own Id back along with other agents present|
+|checkCollision | `x,y` | checks for collision on x,y return `true` if there is one|
+|addPosition | `x,y,ID` | Adds a position to the collision grid on position x,y with ID |
+|updatePosition | `oldX,oldY,newX,newY,ID` | Updates a position on the map, this is not needed for standard collision detection, as an agents positions on the collision grid is automatically updated if `GridMovement` is set to true |
+|reinitializeGrid| `scale` | Sets the precision of the collision grid, default is 1[m]. Scale is defined in meters. This will clear all existing positions |
 
 ## Core
 
@@ -35,8 +35,8 @@ Provides core functionality, such as retrieval of current time (module name `ran
 
 |Function | Arguments | Description |
 |---------|----------|-------------|
-|stopSimulation | | Stops the simulation and runs `cleanUp` for all the agents|
-|time || returns the current time of the simulation in seconds(64bit precision)|
+| `stopSimulation` | | Stops the simulation and runs `cleanUp` for all the agents|
+| `time` || returns the current time of the simulation in seconds(64bit precision)|
 
 ## Event
 
@@ -61,11 +61,11 @@ Allows agents to share values of type number, table or string in central registe
 
 |Function | Arguments | Description |
 |---|---|---| 
-|storeTable | _key, table, check_ | Adds a lua table to the register, _check_ is a boolean that if true will ensure tat various error checks are performed before submitting a value to the register (default is false) |
-|getTable | _key_ | Retrieves a table from the register, if it exists |
-|storeString |_key, string, check_ | Adds a string table to the register |
-|getString | _key_ | Retrieves a string from the central register if it exists|
-|storeNumber | _key, number, check_ | Adds a number to the central number register |
+|storeTable | `key, table, check` | Adds a lua table to the register, `check` is a boolean that if true will ensure that various error checks are performed before submitting a value to the register (default is `false`) |
+|getTable | `key` | Retrieves a table from the register, if it exists |
+|storeString | `key, string, check` | Adds a string table to the register |
+|getString |  `key` | Retrieves a string from the central register if it exists|
+|storeNumber | `key, number, check` | Adds a number to the central number register |
 
 ## Statistics
 
@@ -73,7 +73,7 @@ Provides a number of rudimentary function to enable probabilistic agent function
 
 |Function | Arguments | Description |
 |---|---|---| 
-|randomInteger| _int1, int2_ | returns a random non-floating point value between _int1_ and _int2_|
-|randomFloat | _float1, float2_ | returns a random floating point value between _float1_ and _float2_ |
-|randomMean | _deviation, mean_ | returns a random floating point value with the mean and deviation provided |
-|roundToStep | _value_ | rounds a random floating point number to the step precision of the current simulation|
+|randomInteger| `int1, int2` | returns a random non-floating point value of `[int1`,`int2`] |
+|randomFloat | `float1, float2` | returns a random floating point value of `[float1`,`float2`[ |
+|randomMean | `deviation, mean` | returns a random floating point value with the mean and deviation provided |
+|roundToStep | `value` | rounds a random floating point number to the step precision of the current simulation|
