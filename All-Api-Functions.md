@@ -8,7 +8,7 @@ These functions have are designed to be called directly by the agent, no module 
 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
-|**l_print**		|`string` |Prints `string` which is an html formatted string to simulation output.|
+|**l_print**		|`string` |Prints `string` a html formatted string to simulation output.|
 |**l_debug** 	|`string`| Same as `l_print`, though the output of this can be disabled in the menu|
 |**say** | `string` | see `l_debug`|
 |**shout**| `string` | see `l_print`|
