@@ -6,7 +6,7 @@ This agent is a representation of a simple oscillator that has the following mai
 * **e**. Variance, a stochastic value with a mean of 0, it is the variance of the time period.
 * **r**. Fall-time, determines the time for the oscillations downward flank and thus it's peak time.
 
-The nature of the oscillation can be written as the following function.
+The oscillation value over time can be written as the following function.
 
 [[images/oscillator_form.png|width=600px]]
 
