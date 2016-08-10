@@ -1,6 +1,6 @@
 # The Painter Agent
 
-This agent is designed to show the map module. The map module of Rana is capable of writing and reading colors of the map at any given position. Since the map is affected by scale, the precision of the coloration is defined by the "map scale" parameter.
+This agent is designed to demonstrate map module. The map module of Rana is capable of writing and reading colors of the map at any given position. Since the map is affected by scale, the precision of the coloration is defined by the "map scale" parameter.
 
 ## Painting the Map
 
