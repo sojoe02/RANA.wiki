@@ -73,27 +73,27 @@ pacman -S luajit qt5-base base-devel
 ```
 Rana was developed on Arch linux so it should be straight forward.
 
-## MacOS
+# MacOS
 
 MacOS is a bit complicated. But Rana has been installed and run on macintosh, there are currently no binaries available so you have to compile it yourself, by grapping a release from here https://github.com/sojoe02/RANA/releases
 
 You need the [Xcode](https://developer.apple.com/xcode/) framework for compilation and debugging, and the QT5 macintosh binary (or whatever they call it these days) from here http://doc.qt.io/qt-5/osx.html.
 
-###Lua
+##Lua
 
 You can download Lua binarys from the Lua mainpage, http://www.lua.org. or compile it yourself.
 
-####Linking Lua
+###Linking Lua
 Add static linking to Lua library, by right-clicking in the .pro file. Choose **"Add External Library"** and browse to the \*.a file.
 Change the inclue directory to the files with the source files.
 
-####Add the Dynamic library
+###Add the Dynamic library
 In order to prevent RANA from crashing on launch due to a missing liblua51.dylip file do the following:
 go to Projects, in the side panel and follow:
  Run > Run Environment > Add, then add **DYLD\_LIBRARY\_PATH**, and set it to the path of the liblua51.dylib file. 
 
 You need to do this even if Lua is statically linked.
 
-### Notes on Mac
+## Notes on Mac
 
 If anyone wants to help me release a binary of Rana for mac please contact me (sojoe02@gmail.com). The only reason one does not exist is because I do not have a macintosh system available to me.
