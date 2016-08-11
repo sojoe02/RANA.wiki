@@ -68,6 +68,7 @@ Sample agents are located in Ranas source directory under `/home/<user>/<source_
 ## Arch 
 
 This follows nearly the same procedure as Ubuntu, except the dependency packages are different. They are `luajit qt5-base base-devel`.
+
 ```sh
 pacman -S luajit qt5-base base-devel
 ```
@@ -75,7 +76,9 @@ Rana was developed on Arch linux so it should be straight forward.
 
 # MacOS
 
-MacOS is a bit complicated. But Rana has been installed and run on macintosh, there are currently no binaries available so you have to compile it yourself, by grapping a release from here https://github.com/sojoe02/RANA/releases
+MacOS is a bit complicated. But Rana has been installed and run on macintosh, there are currently no binaries available so you have to compile it yourself, by grapping a release from here: 
+
+https://github.com/sojoe02/RANA/releases
 
 You need the [Xcode](https://developer.apple.com/xcode/) framework for compilation and debugging, and the QT5 macintosh binary (or whatever they call it these days) from here http://doc.qt.io/qt-5/osx.html.
 
@@ -88,12 +91,12 @@ Add static linking to Lua library, by right-clicking in the .pro file. Choose **
 Change the inclue directory to the files with the source files.
 
 ###Add the Dynamic library
-In order to prevent RANA from crashing on launch due to a missing liblua51.dylip file do the following:
-go to Projects, in the side panel and follow:
- Run > Run Environment > Add, then add **DYLD\_LIBRARY\_PATH**, and set it to the path of the liblua51.dylib file. 
+In order to prevent Rana from crashing on launch due to a missing liblua51.dylip file do the following:
+* Go to Projects, in the side panel.
+* The to `Run -> Run Environment -> Add`, then add **DYLD\_LIBRARY\_PATH**, and set it to the path of the liblua51.dylib file. 
 
 You need to do this even if Lua is statically linked.
 
 ## Notes on Mac
 
-If anyone wants to help me release a binary of Rana for mac please contact me (sojoe02@gmail.com). The only reason one does not exist is because I do not have a macintosh system available to me.
+If anyone wants to help me deploy Rana for mac please contact me (sojoe02@gmail.com). The only reason it has not been deployed for mac yet is because I do not have an up to date macintosh system available to me.
