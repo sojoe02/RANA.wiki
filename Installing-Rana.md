@@ -4,11 +4,11 @@
 
 You can just grap a pre-compiled binary from here https://github.com/sojoe02/RANA/releases. 
 
-It just requires you to unzip the install package into a premade installation directory.
+It just requires you to unzip the run-time files into a pre-made installation directory.
 
 ## Compilation on Windows
 
-On Windows compilation of Rana is a rather complicated affair as involves the compilation of lua or luajit and for a 64bit version it involves the compilation of MingGW and QT5. 
+On Windows compilation of Rana is a rather complicated affair as involves the compilation of lua or luajit and for a 64 bit version it involves the compilation of MingGW and QT5. But if you want to give it a go feel free to contact me with any questions.
 
 # Linux 
 
