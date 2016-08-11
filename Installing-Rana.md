@@ -93,7 +93,7 @@ Change the inclue directory to the files with the source files.
 ###Add the Dynamic library
 In order to prevent Rana from crashing on launch due to a missing liblua51.dylip file do the following:
 * Go to Projects, in the side panel.
-* The to `Run -> Run Environment -> Add`, then add **DYLD\_LIBRARY\_PATH**, and set it to the path of the liblua51.dylib file. 
+* Then to `Run -> Run Environment -> Add`, then add **DYLD\_LIBRARY\_PATH**, and set it to the path of the liblua51.dylib file. 
 
 You need to do this even if Lua is statically linked.
 
