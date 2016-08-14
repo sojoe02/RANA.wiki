@@ -18,6 +18,7 @@ These functions have are designed to be called directly by the agent, no module 
 |:-----------------------|:-------------|:----------------------|
 |**l_modifyMap**	|`x, y, R, G, B`|	Changes the color of the map, at `x,y`, where `R, G` and `B` corresponds to a signed 8 bit integer,  red, green and blue |
 |**l_checkMap**|`x,y`| Returns the 8 bit signed(0-255) R,G and B values of a specific section of the map. Will return 256,256,256 if the position checked is out of bounds.|
+|**l_getMaskRadial**|`radius, x, y`| Returns a nested table with valid `x,y` coordinates with-in the `radius` | 
 
 ##Shared Values
 
@@ -58,6 +59,7 @@ These functions have are designed to be called directly by the agent, no module 
 **l_updatePosition**	|`oldX`, `oldY`, `newX`, `newY`, `ID`| Updates a position from `oldX`,`oldY` to `newX`,`newY` , if the agent has *GridMove* set to `true` it's positions will automatically be updated in the collision table |
 |**l_checkPosition**	|`x`, `y`| Returns a list of the ID's of the agents at position `x`,`y`|
 |**l_checkCollision**	|`x`, `y`| Returns a boolean that is true if an agent is occupying `x`,`y`|
+|**l_radialCollisionScan|`ID,radius,x,y`| Returns a nested table containing all the agent within the radius and their positions ignores agents with id=ID|
 
 ##Simulation Manipulation
 
