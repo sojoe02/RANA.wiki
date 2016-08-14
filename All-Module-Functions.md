@@ -17,9 +17,9 @@ Agent manipulation module, that allows for adding and removing agents and joinin
 
 ## Collision detection
 
-Provides the ability to check positions for the presence of agents. Collision detection is handled by a position mapping implementation seperate from the Rana core that otherwise handles movement. Only agents that has set the `GridMovement` boolean to `true`.
+Provides the ability to check positions for the presence of agents via a map-wide collision grid. Collision detection is handled by a position mapping implementation separate from the Rana core that otherwise handles movement. Only an agent that sets the `GridMovement` boolean to `true` either during it's initialization phase or when moving will be registered in the collision grid (see [[the collision detection|collision-detection]] for an example). 
 
-As agent positions are floating point values with 64 bit precision, the grid needs to be defined at a certain precision level. At scale 1 the grid considers all agents within 1 meter on the same spot. E.g one agent on `1.323,1.321` and another on `1.9,1.732` will be considered to be on the same spot. It is possible to control the scale of the grid by reinitializing the grid with a different scale, the scale must be a multiple of 10 E.g. 0.01 or 100. 
+As agent positions are floating point values with 64 bit precision, the grid needs to be defined at a certain precision level. At scale 1 the grid considers all agents within 1 meter on the same spot. E.g one agent on `1.323,1.321` and another on `1.9,1.732` will be considered to be on the same spot. It is possible to control the scale of the grid by re-initializing the grid with a different scale, the scale must be a multiple of 10 E.g. 0.01 or 100. 
 
 |Function | Arguments | Description |
 |---------|----------|-------------|
@@ -28,6 +28,7 @@ As agent positions are floating point values with 64 bit precision, the grid nee
 |addPosition | `x,y,ID` | Adds a position to the collision grid on position x,y with ID |
 |updatePosition | `oldX,oldY,newX,newY,ID` | Updates a position on the map, this is not needed for standard collision detection, as an agents positions on the collision grid is automatically updated if `GridMovement` is set to true |
 |reinitializeGrid| `scale` | Sets the precision of the collision grid, default is 1[m]. Scale is defined in meters. This will clear all existing positions |
+|radialCollisionScan| `radius` | Very fast radial scanning via an API call, will return a nested table with all ID's and their position X and Y within range of the agent in a given radius. Unlike checkCollision this function will not return the agent itself, e.g `{[1]={posX=161,posY=146,id=52 },[2]={posX=174,posY=147,id=21 }}`. Returns `nil` if no agents are found. for an example see agent `09_radial_scanner.lua`.|
 
 ## Core
 
@@ -54,6 +55,16 @@ table = {id=ID, desc=myID}
 --Lua table initialized as a string
 tableString = "{id="..ID..",desc=myID}"
 ```
+
+## Map
+
+Provides map interaction and scanning capability to the agent. These functions allows the agent to read and write to the 2D map in Rana, see [[map manipulation agent|map manipulation]].
+
+|Function | Arguments | Description |
+|---|---|---| 
+|checkColor|`x,y`| Checks the color of the given x,y coordinate, returns a table with the R,G and B values|
+|modifyColor|`x,y,r,g,b`| Changes the color of a given `x,y` coordinate. `r,g,b` are channel red greed and blue respectively, they are 8 bit values and must be between 0 and 255.|
+|getRadialMask|`radius`| returns a table with valid coordinates within the given radius, uses the same fast algorithm as the radial collision detection algorithm, `09_radial_scanner.lua` also displays this feature|
 
 ## Shared
 
