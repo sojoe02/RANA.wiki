@@ -59,7 +59,7 @@ These functions have are designed to be called directly by the agent, no module 
 **l_updatePosition**	|`oldX`, `oldY`, `newX`, `newY`, `ID`| Updates a position from `oldX`,`oldY` to `newX`,`newY` , if the agent has *GridMove* set to `true` it's positions will automatically be updated in the collision table |
 |**l_checkPosition**	|`x`, `y`| Returns a list of the ID's of the agents at position `x`,`y`|
 |**l_checkCollision**	|`x`, `y`| Returns a boolean that is true if an agent is occupying `x`,`y`|
-|**l_radialCollisionScan|`ID,radius,x,y`| Returns a nested table containing all the agent within the radius and their positions ignores agents with id=ID|
+|**l_radialCollisionScan**|`ID,radius,x,y`| Returns a nested table containing all the agent within the radius and their positions ignores agents with id=ID|
 
 ##Simulation Manipulation
 
