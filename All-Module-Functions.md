@@ -24,9 +24,9 @@ As agent positions are floating point values with 64 bit precision, the grid nee
 |Function | Arguments | Description |
 |---------|----------|-------------|
 |checkPosition| `x, y` | checks whether there are any agent on `x,y` and returns a table with agent IDs present on the `x,y` position. If the agent checks it's own position it will get it's own Id back along with other agents present|
-|checkCollision | `x,y` | checks for collision on x,y return `true` if there is one|
-|addPosition | `x,y,ID` | Adds a position to the collision grid on position x,y with ID |
-|updatePosition | `oldX,oldY,newX,newY,ID` | Updates a position on the map, this is not needed for standard collision detection, as an agents positions on the collision grid is automatically updated if `GridMovement` is set to true |
+|checkCollision | `x, y` | checks for collision on x,y return `true` if there is one|
+|addPosition | `x, y, ID` | Adds a position to the collision grid on position x,y with ID |
+|updatePosition | `oldX, oldY, newX, newY, ID` | Updates a position on the map, this is not needed for standard collision detection, as an agents positions on the collision grid is automatically updated if `GridMovement` is set to true |
 |reinitializeGrid| `scale` | Sets the precision of the collision grid, default is 1[m]. Scale is defined in meters. This will clear all existing positions |
 |radialCollisionScan| `radius` | Very fast radial scanning via an API call, will return a nested table with all ID's and their position X and Y within range of the agent in a given radius. Unlike checkCollision this function will not return the agent itself, e.g `{[1]={posX=161,posY=146,id=52 },[2]={posX=174,posY=147,id=21 }}`. Returns `nil` if no agents are found. for an example see agent `09_radial_scanner.lua`.|
 
@@ -62,8 +62,8 @@ Provides map interaction and scanning capability to the agent. These functions a
 
 |Function | Arguments | Description |
 |---|---|---| 
-|checkColor|`x,y`| Checks the color of the given x,y coordinate, returns a table with the R,G and B values|
-|modifyColor|`x,y,r,g,b`| Changes the color of a given `x,y` coordinate. `r,g,b` are channel red greed and blue respectively, they are 8 bit values and must be between 0 and 255.|
+|checkColor|`x, y`| Checks the color of the given x,y coordinate, returns a table with the R,G and B values|
+|modifyColor|`x, y, r, g, b`| Changes the color of a given `x,y` coordinate. `r,g,b` are channel red greed and blue respectively, they are 8 bit values and must be between 0 and 255.|
 |getRadialMask|`radius`| returns a table with valid coordinates within the given radius, uses the same fast algorithm as the radial collision detection algorithm, `09_radial_scanner.lua` also displays this feature|
 
 ## Shared
