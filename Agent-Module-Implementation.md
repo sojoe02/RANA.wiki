@@ -62,7 +62,7 @@ The `to` function uses another function to set a new value for `Speed` rather th
 ```Lua
 function ranaLibMovement.setSpeed(speed)
 	if type(speed) == "number" and speed > 0 then
-		MovementSpeed = speed	
+		Speed = speed	
 	end
 end
 ```
