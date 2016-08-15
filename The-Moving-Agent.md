@@ -32,7 +32,7 @@ So we can just have the following behaviour code for the agent, code that is bot
 Move = require "ranalib_movement"
 
 function takeStep()
-	if Moving ~= true then Move.toRandom()	end
+	if not Moving then Move.toRandom()	end
 end
 ```
 
