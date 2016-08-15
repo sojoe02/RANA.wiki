@@ -4,11 +4,11 @@
 
 ## Introduction
 
-Rana, a multi-agent systems (MAS) simulation tool is offered as an alternative to existing tools such as Netlogo and others. Rana is implemented in C++, Qt and Lua. Qt is used for the user interface and graphic feedback, Lua is used to provide a high performance agent modelling language.
+Rana, a multi-agent systems (MAS) simulation tool is offered as an alternative to existing tools such as Netlogo and others. Rana is implemented in C++, Qt and Lua. Qt is used for the user interface and graphic environment and graphic representation and Lua is used to provide a high performance run-time agent modelling language, with JIT compiling support.
 
 ### History
 
-The first, and rather crude iteration of Rana was originally conceived as part of a master thesis that sought to enable real-time multi-agent system(MAS) simulation of male frog communication in a frog chorus. Rana has, in it's current iteration, evolved into a multi-purpose simulation and modelling tool for real-time multi-agent systems.
+The first, and rather crude iteration of Rana (Kasterberous) was originally conceived as part of a master thesis that sought to enable real-time multi-agent system(MAS) simulation of male frog communication in a frog chorus. Rana has, in it's current iteration, evolved into a multi-purpose simulation and modelling tool for real-time multi-agent systems.
 
 ## Technology
 
