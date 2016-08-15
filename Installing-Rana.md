@@ -2,7 +2,7 @@
 
 # Windows
 
-You can just grap a pre-compiled binary from here https://github.com/sojoe02/RANA/releases. 
+You can just grab a pre-compiled binary from here https://github.com/sojoe02/RANA/releases. 
 
 It just requires you to unzip the run-time files into a pre-made installation directory.
 
