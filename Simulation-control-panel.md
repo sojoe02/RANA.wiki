@@ -14,7 +14,7 @@ Rana's simulation control panel allows the user to setup and run a simulation. f
 8. **Map Scale**. Sets the scale of the map, which is the amount of pixels that each meter covers (see [[Rana's map|the-map]]).
 9. **Initialize**. Start simulation initialization, checks whether a map has been defined and the syntax of the main agents (see [[Common errors in Rana|RanaDebug]]). If the previous checks are successfull it loads up the main agents intialization function (see [[Agent modelling introduction|agent-modelling,-introduction]]).
 10. **Simulation Threads**. Defines the amount of computing threads to allocate for the simulation. It is not recommended to set this number higher than the amount of agents active, or the amount of available CPU threads available (see [[Multi-core support in Rana|multi-core-support-information]].
-11. **Event overview**. Displays the current amount of both external and internal events (see [[Rana events|RanaEvents]]).
+11. **Event overview**. Displays the current amount of both external and internal events (see [[Rana events|Rana Events]]).
 12. **Initialize**. Initializes the agents.
 13. **Run/Stop**. If the main agent initialization was succesfull this will start the simulation, if a simulation is running this button will stop the simulation.
 14. **Time**. Displays the current simulation time in seconds.
