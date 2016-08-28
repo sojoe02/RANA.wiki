@@ -56,7 +56,7 @@ These functions have are designed to be called directly by the agent, no module 
 |**l_initializeGrid** | `scale` | Reinitializes the collision grid, with a new scale, clears the existing one of all data|
 |**l_addPosition**| `x`,`y`,`ID` | Adds an `x`,`y` position to the collision table, with an agent `ID`. This can be used multiple times to occupy more than one square.|
 **l_updatePosition**	|`oldX`, `oldY`, `newX`, `newY`, `ID`| Updates a position from `oldX`,`oldY` to `newX`,`newY` , if the agent has *GridMove* set to `true` it's positions will automatically be updated in the collision table |
-|**l_updatePositionIfFree| `oldX`, `oldY`, `newX`, `newY`, `ID` | Updates a position in the collision detection map, if the position is free, this is done *atomically* across threads | 
+|**l_updatePositionIfFree**| `oldX`, `oldY`, `newX`, `newY`, `ID` | Updates a position in the collision detection map, if the position is free, this is done *atomically* across execution threads | 
 |**l_checkPosition**	|`x`, `y`| Returns a list of the ID's of the agents at position `x`,`y`|
 |**l_checkCollision**	|`x`, `y`| Returns a boolean that is true if an agent is occupying `x`,`y`|
 |**l_radialCollisionScan**|`ID,radius,x,y`| Returns a nested table containing all the agent within the radius and their positions ignores agents with id=ID|
