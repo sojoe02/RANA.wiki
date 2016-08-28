@@ -37,8 +37,8 @@ Provides core functionality, such as retrieval of current time (module name `ran
 
 |Function | Arguments | Description |
 |---------|----------|-------------|
-| `stopSimulation` | | Stops the simulation and runs `cleanUp` for all the agents|
-| `time` || returns the current time of the simulation in seconds(64bit precision)|
+| stopSimulation | | Stops the simulation and runs `cleanUp` for all the agents|
+| time || returns the current time of the simulation in seconds(64bit precision)|
 
 ## Event
 
