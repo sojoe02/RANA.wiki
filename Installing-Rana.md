@@ -2,9 +2,11 @@
 
 # Windows
 
-You can just grab a pre-compiled binary from here https://github.com/sojoe02/RANA/releases. 
+## Installation
 
-It just requires you to unzip the run-time files into a pre-made installation directory.
+You can just grab a pre-compiled binary from here https://github.com/sojoe02/RANA/releases. As Rana supports run-time agent and module design, the normal user will never need to compile it.
+
+Installation is done by unzipping the run-time files into a pre-made installation directory. Rana can then be launched by double clicking on  `Rana_qt.exe`.
 
 ## Compilation on Windows
 
