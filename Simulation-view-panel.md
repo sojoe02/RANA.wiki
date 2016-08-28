@@ -1,6 +1,6 @@
 #The Live View
 
-The Live view pane uses the QT graphics scene to render a view of the current state of the simulation. This is only useful if a suitable delay has been set as Rana will run a simulation as fast as the hardware allows. The scene will updated approximately once every (realtime) 50[ms].
+The Live view pane uses the QT graphics scene to render a view of the current state of the simulation. This is only useful if a suitable delay has been set as Rana will run a simulation as fast as the hardware allows. The scene will updated approximately once every 50[ms].
 
 [[images/rana_ui_liveview.png | width=640px]]
 
