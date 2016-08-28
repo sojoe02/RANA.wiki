@@ -59,7 +59,7 @@ l_updatePosition	|`oldX`, `oldY`, `newX`, `newY`, `ID`| Updates a position from 
 |l_updatePositionIfFree| `oldX`, `oldY`, `newX`, `newY`, `ID` | Updates a position in the collision detection map, if the position is free, this is done *atomically* across execution threads | 
 |l_checkPosition	|`x`, `y`| Returns a list of the ID's of the agents at position `x`,`y`|
 |l_checkCollision	|`x`, `y`| Returns a boolean that is true if an agent is occupying `x`,`y`|
-|l_radialCollisionScan|`ID,radius,x,y`| Returns a nested table containing all the agent within the radius and their positions ignores agents with id=ID|
+|l_radialCollisionScan|`ID,radius,x,y`| Returns a nested table containing all the agent ID's within the radius along with the agents positions, will ignore agents with id=ID|
 
 ##Simulation Manipulation
 
