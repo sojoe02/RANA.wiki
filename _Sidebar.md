@@ -1,6 +1,7 @@
 1. [[Main page, Introduction|Home]]
 2. [[Installation|Installing Rana]]
 3. [[Ranas User Interface|Ranas-User-Interface]]
+ * [[The control panel|Simulation control panel]]
 4. [[The Map | the-map]]
 5. [[Precision Levels|rana-precision-levels]]
 6. [[Rana Events|rana-events]]
