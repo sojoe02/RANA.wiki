@@ -28,7 +28,7 @@ git clone https://github.com/sojoe02/RANA.git
 
 ### Installation
 
-* First You need the dependency packages `build-essential`, `libluajit-5.1-dev` and `qt5-default`. Then do the following.
+* First you need the dependency packages `build-essential`, `libluajit-5.1-dev` and `qt5-default`. Then do the following.
 * Open up your favorite terminal emulator and type in.
 ```sh
 sudo apt-get install build-essential libluajit-5.1-dev qt5-default
