@@ -25,7 +25,7 @@ function initializeAgent()
 	say("Repulser agent #: " .. ID .. " has been initialized")
 
 	-- move to the center of the map
-	Speed = 40	
+	Speed = 10	
 	Move.to{x= ENV_WIDTH/2, y= ENV_HEIGHT/2}		
 	GridMove = true
 end
@@ -44,7 +44,7 @@ function takeStep()
 		
 		Agent.changeColor{r=255}
 
-		if counter % 1000 then --only scan once every 1000 step 
+		if counter % 100 == 0 then --only scan once every 100 steps
 			table = Collision.radialCollisionScan(repulsionRange)
 			if table ~= nil then
 				--set a random destination modifier
@@ -66,7 +66,6 @@ function takeStep()
 				Move.to{x=PositionX+destX, y=PositionY+destY} 	
 			end
 		end
-		counter = 0
 	else
 		Agent.changeColor{b=255}
 	end
