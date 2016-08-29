@@ -76,5 +76,5 @@ end
 
 ```
 
-## Live View Output With 100 Agents)
+## Live View Output With 100 Agents
 [[movies/07_gridmover.gif]]
