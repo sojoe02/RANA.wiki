@@ -26,8 +26,8 @@ As agent positions are floating point values with 64 bit precision, the grid nee
 |checkPosition| `x, y` | checks whether there are any agent on `x,y` and returns a table with agent IDs present on the `x,y` position. If the agent checks it's own position it will get it's own Id back along with other agents present|
 |checkCollision | `x, y` | checks for collision on x,y return `true` if there is one|
 |addPosition | `x, y, ID` | Adds a position to the collision grid on position x,y with ID |
-|updatePosition |  | Updates a position on the map, this is not needed for standard collision detection, as an agents positions on the collision grid is automatically updated if `GridMovement` is set to true |
-|updatePositionIfFree| `oldX, oldY, newX, newY, ID` | Updates a position on the map, if that position is free of other agents. This is handled atomically across execution threads |
+|updatePosition | `newX, newY, ID` | Updates a position on the map, this is not needed for standard collision detection, as an agents positions on the collision grid is automatically updated if `GridMovement` is set to true |
+|updatePositionIfFree| `newX, newY, ID` | Updates a position on the map, if that position is free of other agents. This is handled atomically across execution threads |
 |reinitializeGrid| `scale` | Sets the precision of the collision grid, default is 1[m]. Scale is defined in meters. This will clear all existing positions |
 |radialCollisionScan| `radius` | Very fast radial scanning via an API call, will return a nested table with all ID's and their position X and Y within range of the agent in a given radius. Unlike checkCollision this function will not return the agent itself, e.g `{[1]={posX=161,posY=146,id=52 },[2]={posX=174,posY=147,id=21 }}`. Returns `nil` if no agents are found. for an example see agent `09_radial_scanner.lua`.|
 
