@@ -75,7 +75,7 @@ end
 ```
 
 ## Map Output (500 agents)
-[[movies/collision.gif]]
+[[movies/07_gridmover.lua]]
 
 ## Retrieving Collision Information
 
