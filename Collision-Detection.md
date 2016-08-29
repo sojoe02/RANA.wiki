@@ -31,7 +31,7 @@ function initializeAgent()
 end
 ```
 
-## Repulsing the other agents
+## Repulsion by the other agents
 
 Once movement is stopped the agent will do radial scans for other agents, if agents are found it will move to a destination that is in the opposite direction of the detected agent, if more than one agent is detected it will choose a random one to move away from.
 This will exhibit a repulsing effect and ensure that agent distribute themselves evenly across the map. The agent will change colors to blue when moving and red when still.
