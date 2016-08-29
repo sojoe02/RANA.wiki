@@ -1,4 +1,4 @@
-# The Grid Mover Agent
+# The Repulser Agent
 
 It is possible for agents to register themselves to a collision detection table by setting the `GridMove=true`. This will register the agents position to a collision detection table that allows for for other agents to detect their presence on the map.
 
