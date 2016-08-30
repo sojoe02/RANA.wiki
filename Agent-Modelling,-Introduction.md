@@ -9,7 +9,9 @@ The agent modelling chapters of this Wiki will, for the time being, only deal wi
 
 ## To DSL or not to DSL
 
-Other multi-agent systems usually provide a domain specific language (DSL) that provides a relatively low thresshold for agent modelling. Here we have found that Lua can with the right amount of library support provide very clean and easy modelling of specific agent behaviour while still having a full featured programming language at the modellers disposal.
+Other multi-agent systems simulators usually provide a domain specific modelling langauge, that provides a relatively low learning thresshold for agent modelling.
+
+In Rana we have found that Lua with the right level of module support provides a clean and easy of use modelling language. Lua makes for a nice language to define specific agent behaviours while still being a full featured programming language offering a powerful set of tools to the agent modeller.
 
 
 
