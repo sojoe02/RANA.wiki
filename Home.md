@@ -12,7 +12,7 @@ The first, and rather crude iteration of Rana (Kasterberous) was originally conc
 
 ## Technology
 
-RANA utilise three technologies, each covering different aspects of the framework.
+RANA is implemented via three technologies, each covering different aspects of the framework.
 - C++(11/14) for the simulation for and agent interface.
 - Lua for run-time agent design (either via [official Lua](https://www.lua.org) or [luaJIT](http://luajit.org/), Luajit is supported as it offers much better performance in agent behaviour than regular Lua).
 - Qt is used for the user interface, graphics presentation and parts of the API.
