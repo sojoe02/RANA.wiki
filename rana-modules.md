@@ -13,7 +13,7 @@ Modules are updated during run-time, on each instantiation, so there is no need 
 
 ## Provided Modules
 
-Rana comes with a number of modules that are meant to provide basic support for movement, event handling, statistics etc. A full list of provided modules are listed in the [[module overview|module overview ]].
+Rana comes with a number of modules that are meant to provide basic support for movement, event handling, statistics etc. A full list of provided modules are listed in the [[module overview|All Module Functions ]].
 
 
 
