@@ -21,5 +21,5 @@
  * [[The Master Agent| the-master-agent]]
  * [[Sharing Values|value-share]]
  * [[Collecting Data|Data Collection]]
-11. [[The Event Visualization|event-visualization]]
+11. [[Event Visualization|event-visualization]]
 
