@@ -10,4 +10,4 @@ Below is an example of  very simple event visualization performed in Rana, that 
 
 [[movies/visualizer_interface.gif]]
 
-In the live simulation the only way the user get some idea of what was going would be to inspect the output from the pingpong agents. But the visualizer gives a clear overview of what is going on.
+In the live simulation the only way the user get some idea of what was going would be to inspect the output from the pingpong agents. But the visualizer provides a clear overview of what is going on. How agent 1 emits a ping and the other responds with pong events as expected by the agent design.
