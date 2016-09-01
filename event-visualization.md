@@ -9,3 +9,5 @@ Rana offers an interface for calculate a what I like to call a `z` value. Which 
 Below is an example of  very simple event visualization performed in Rana, that features 3 pingpong agents. The events of the pingpong agent travels at the speed of light an can thus be observed over time by calculating a `z` value for each section of the map (of a user defined resolution), splitting the map into timeslices, define some suitable color palette for `z` values and play back those timeslices.
 
 [[movies/visualizer_interface.gif]]
+
+In the live simulation the only way the user get some idea of what was going would be to inspect the output from the pingpong agents. But the visualizer gives a clear overview of what is going on.
