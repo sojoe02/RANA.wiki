@@ -1,6 +1,6 @@
 # Introduction
 
-Events and their propagation are invisible entities in the live visualization. In a live simulation events are processed at agent level it would be very inefficient need to process an events at every section of the environment.
+Events and their propagation are invisible entities in the live visualization. In a live simulation events are processed at agent level it would be very inefficient to process events at every section of the environment.
 
 While it is possible for the user to generate some visual queues when an agent emits and receives an event, it is not really possible to visualize the event scape e.g. make it possible to see the soundscape of a frog chorus in terms of mating calls or see a ball flying through the air as expressed in an event.
 
