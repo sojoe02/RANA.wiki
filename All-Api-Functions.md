@@ -29,7 +29,7 @@ These functions have are designed to be called directly by the agent, no module 
 |l_addSharedString	|`key, string`| adds `string` to a shared hash-map, with `key` of type string. E.g. this can be used to store serialized tables|
 |l_getSharedString	|`key`| returns the string associated with `key`, if `key` does not exist it returns "no_value"|
 
-##Utility
+##Physics
 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
