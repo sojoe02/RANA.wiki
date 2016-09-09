@@ -14,7 +14,7 @@ Rana has, in it's current iteration, evolved into a multi-purpose simulation and
 
 ### History
 
-The first, and rather crude iteration of Rana (Kasterberous) was originally conceived as part of a master thesis that sought to enable real-time multi-agent system(MAS) simulation of male frog communication in a frog chorus. Kasterberous provided a proof of concept that showed that real-time multi-agent simulations is feasible on modern personal computers. It is on that proof of concept that Rana was built.
+The first, and rather crude iteration of Rana (Kasterberous) was originally conceived as part of a master thesis that sought to enable real-time multi-agent system(MAS) simulation of male frog communication in a frog chorus. Kasterberous provided a proof of concept that showed that real-time multi-agent simulations is feasible on modern personal computers. It is on that proof of concept that Rana is built.
 
 ## Technology
 
