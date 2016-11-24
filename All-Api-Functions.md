@@ -54,12 +54,12 @@ These functions have are designed to be called directly by the agent, no module 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
 |l_initializeGrid| `scale` | Reinitializes the collision grid, with a new scale, clears the existing one of all data|
-|l_addPosition| `x`,`y`,`ID` | Adds an `x`,`y` position to the collision table, with an agent `ID`. This can be used multiple times to occupy more than one square.|
+|l_addPosition| `x`, `y`, `ID` | Adds an `x`,`y` position to the collision table, with an agent `ID`. This can be used multiple times to occupy more than one square.|
 l_updatePosition	|`oldX`, `oldY`, `newX`, `newY`, `ID`| Updates a position from `oldX`,`oldY` to `newX`,`newY` , if the agent has *GridMove* set to `true` it's positions will automatically be updated in the collision table |
 |l_updatePositionIfFree| `oldX`, `oldY`, `newX`, `newY`, `ID` | Updates a position in the collision detection map, if the position is free, this is done *atomically* across execution threads | 
 |l_checkPosition	|`x`, `y`| Returns a list of the ID's of the agents at position `x`,`y`|
 |l_checkCollision	|`x`, `y`| Returns a boolean that is true if an agent is occupying `x`,`y`|
-|l_radialCollisionScan|`ID,radius,x,y`| Returns a nested table containing all the agent ID's within the radius along with the agents positions, will ignore agents with id=ID|
+|l_radialCollisionScan|`ID,radius, x, y`| Returns a nested table containing all the agent ID's within the radius along with the agents positions, will ignore agents with id=ID|
 
 ##Simulation Manipulation
 
@@ -72,6 +72,6 @@ l_updatePosition	|`oldX`, `oldY`, `newX`, `newY`, `ID`| Updates a position from 
 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
-|l_addAgent | `x`,`y`,`z`,`path`,`filename` | Adds a new agent at a given `x`,`y` and `z` position using `path` and `filename`, the simulation will stop with a warning if the agent source cannot be found. Returns the id of the new agent|
+|l_addAgent | `x`, `y`, `z`, `path`, `filename` | Adds a new agent at a given `x`,`y` and `z` position using `path` and `filename`, the simulation will stop with a warning if the agent source cannot be found. Returns the id of the new agent|
 |l_removeAgent| `id` | Removes agent with *id*. Returns true or false depending on whether removal is successful. This will also clear the Agent from the collision table| 
-|l_changeAgentColor | `id`,`r`,`g`,`b`,`alpha`| changes the color of the graphic representation of the agent, returns `true` if the color values are valid|
+|l_changeAgentColor | `id`, `r`,`g` ,`b` ,`alpha`| changes the color of the graphic representation of the agent, returns `true` if the color values are valid|
