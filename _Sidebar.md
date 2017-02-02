@@ -22,5 +22,6 @@
  * [[Sharing Values|value-share]]
  * [[Collecting Data|Data Collection]]
 11. [[Event Visualization|event-visualization]]
-A. [[Todo List|todo-list]]
+
+A. [[Todo List|Todo features]]
 
