@@ -2,7 +2,7 @@
 
 Below is a listing of all the API functions available in Rana.
 
-##Output
+## Output
 
 These functions have are designed to be called directly by the agent, no module is needed.
 
@@ -20,7 +20,7 @@ These functions have are designed to be called directly by the agent, no module 
 |l_checkMap|`x,y`| Returns the 8 bit signed(0-255) R,G and B values of a specific section of the map. Will return 256,256,256 if the position checked is out of bounds.|
 |l_getMaskRadial|`radius, x, y`| Returns a nested table with valid `x,y` coordinates with-in the `radius` | 
 
-##Shared Values
+## Shared Values
 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
@@ -29,7 +29,7 @@ These functions have are designed to be called directly by the agent, no module 
 |l_addSharedString	|`key, string`| adds `string` to a shared hash-map, with `key` of type string. E.g. this can be used to store serialized tables|
 |l_getSharedString	|`key`| returns the string associated with `key`, if `key` does not exist it returns "no_value"|
 
-##Physics
+## Physics
 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
@@ -39,7 +39,7 @@ These functions have are designed to be called directly by the agent, no module 
 |l_getRandomInteger|`uint1, uint2`	| Returns a 64 unsigned integer between [`uint1, uint2`], uses Mersenne twister with a simulation central seed|
 
 
-##Simulation Variables
+## Simulation Variables
 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
@@ -49,7 +49,7 @@ These functions have are designed to be called directly by the agent, no module 
 |l_getEnvironmentSize	||Returns width and height of the environment(starts at 0)|
 |l_getAgentPath			||Returns two strings, the path of the agent(no filename) and the filename of the main lua agent file|
 
-##Collision Detection
+## Collision Detection
 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
@@ -61,14 +61,14 @@ l_updatePosition	|`oldX`, `oldY`, `newX`, `newY`, `ID`| Updates a position from 
 |l_checkCollision	|`x`, `y`| Returns a boolean that is true if an agent is occupying `x`,`y`|
 |l_radialCollisionScan|`ID,radius, x, y`| Returns a nested table containing all the agent ID's within the radius along with the agents positions, will ignore agents with id=ID|
 
-##Simulation Manipulation
+## Simulation Manipulation
 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
 |l_stopSimulation	|| Tells the simulation core to stop the current simulation when the next macroStep is done|
 
 
-##Agent Manipulation
+## Agent Manipulation
 
 |Function		|Arguments	|Description		|
 |:-----------------------|:-------------|:----------------------|
