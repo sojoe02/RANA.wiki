@@ -24,6 +24,7 @@
 11. [[Event Visualization|event-visualization]]
 12. [[Setup of mass experiments]]
  * [[Extended example - Agent file]]
+ * [[Extended example - Configuration file]]
 
 A. [[Todo List|Todo features]]
 
