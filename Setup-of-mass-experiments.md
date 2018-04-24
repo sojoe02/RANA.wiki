@@ -1,6 +1,9 @@
 # Introduction
 
-Currently a feature for doing large scale experiments in under development, but can be accessed through the branch tmpDev. The essential part of this feature is being able to do either large scale parameter search, or experiments of agents with randomized parameters. 
+Currently a feature for doing large scale experiments in under development, but can be accessed through the branch tmpDev 
+[here](https://github.com/sojoe02/RANA/tree/tmpDev). 
+
+The essential part of this feature is being able to do either large scale parameter search, or experiments of agents with randomized parameters. 
 
 This is done by having a single simulation configuration file, which have information of:
 * Which agents to use, and how many. 
