@@ -1,4 +1,4 @@
-## Simulation configuation file A-Z
+# Simulation configuation file A-Z
 
 The simulation configuration file works as the mail decider for what RANA needs to do. This includes which agents should be used, which parameters RANA, and the agents should use. This is split into three different tables which is then used by RANA. This section will go through how the three tables can be set.
 
@@ -72,5 +72,36 @@ Elsewise it would be adviceable to leave the table empty as such:
 
 ```lua
 sim={
+}
+```
+
+# Example file
+
+For completion here is the full simulation fill, which will instantiate a total of 5 agents. Which will run a RANA simulation for 100 seconds on four CPU threads, where all the parameters are tried ten times for a total of 450 simulations.
+
+```lua
+agents={
+    "/home/user/path_to_rana/lua_agents/18_microphone.lua", -- Will instantiate 1 agent
+    "/home/user/path_to_rana/lua_agents/18_green.lua", 4,   -- Will instantiate 4 agents
+}
+sim={
+     eDistPrecision = 0.000001,
+     stepPrecision  = 0.001,
+     runTime        = 100,
+     mapWidth       = 200,
+     mapHeight      = 200,
+     mapScale       = 1.0,
+     simThreads     = 4,
+}
+param={
+    {8001},                 -- Test number
+    {1,10},                 -- Number of experiments per variable.
+    {0.400,0.010,0.6001},   --T
+    {0.015,0.002,0.0451},   --e
+    {0.050,0.010,0.1501},   --r
+    {0.05},                 --y
+    {0.20},                 --s
+    {0.06},                 --t
+    {0.050},                --x
 }
 ```
