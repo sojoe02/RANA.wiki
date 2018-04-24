@@ -23,6 +23,7 @@
  * [[Collecting Data|Data Collection]]
 11. [[Event Visualization|event-visualization]]
 12. [[Setup of mass experiments]]
+ * [[Extended example]]
 
 A. [[Todo List|Todo features]]
 
