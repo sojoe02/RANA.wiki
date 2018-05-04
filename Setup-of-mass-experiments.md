@@ -1,7 +1,7 @@
 # Introduction
 
-Currently a feature for doing large scale experiments in under development, but can be accessed through the branch tmpDev 
-[here](https://github.com/sojoe02/RANA/tree/tmpDev). 
+Currently a feature for doing large scale experiments in under development, but can be accessed through the branch development 
+[here](https://github.com/sojoe02/RANA/tree/development). 
 
 The essential part of this feature is being able to do either large scale parameter search, or experiments of agents with randomized parameters. 
 
