@@ -31,7 +31,7 @@ git clone https://github.com/sojoe02/RANA.git
 * First you need the dependency packages `build-essential`, `libluajit-5.1-dev` and `qt5-default`. Then do the following.
 * Open up your favorite terminal emulator and type in.
 ```sh
-sudo apt-get install build-essential libluajit-5.1-dev qt5-default
+sudo apt-get install build-essential libluajit-5.1-dev qt5-default liblua5.1-dev libargtable2-dev 
 ```
 * Unpack the Rana source to some directory 
 ```sh
