@@ -22,7 +22,8 @@
  * [[Sharing Values|value-share]]
  * [[Collecting Data|Data Collection]]
 11. [[Event Visualization|event-visualization]]
-12. [[Setup of mass experiments]]
+12. [[Setup MAS - first time]]
+13. [[Setup of mass experiments]]
  * [[Extended example - Agent file]]
  * [[Extended example - Configuration file]]
 
