@@ -18,7 +18,7 @@ This section will show a short example of a configuration file,
 
 ```lua
 agents = {
-     /home/user/path_to_RANA/lua_agent/ping_pong_01.lua, 2, -- Path to the agent(s)
+     "/home/user/path_to_RANA/lua_agent/ping_pong_01.lua", 2, -- Path to the agent(s)
 }
 param = {
      {21},       -- Parameter '1', is a static parameter which is accessible by the agents.
