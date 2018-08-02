@@ -1,6 +1,6 @@
 # Guide to starting your first simulation
 
-## Ubuntu (and other Debian derivatives) installation guide
+## Ubuntu installation guide
 
 The following procedure has been tested on a 'clean' installation of Ubuntu 18.04LTS running on a KVM.
 
@@ -28,7 +28,7 @@ sudo apt-get install build-essential libluajit-5.1-dev qt5-default liblua5.1-dev
 
 * Then change to the target directory 
 ```sh 
-cd Rana
+cd RANA
 ```
 
 * Setup the target with `qmake`.
