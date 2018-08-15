@@ -16,6 +16,11 @@ mkdir workspace && cd workspace
 git clone https://github.com/sojoe02/RANA.git
 ```
 
+* Then change to the target directory 
+```sh 
+cd RANA
+```
+
 * Head over to the development branch.
 ```sh 
 git checkout development
@@ -26,10 +31,7 @@ git checkout development
 sudo apt-get install build-essential libluajit-5.1-dev qt5-default liblua5.1-dev libargtable2-dev 
 ```
 
-* Then change to the target directory 
-```sh 
-cd RANA
-```
+
 
 * Setup the target with `qmake`.
 ```sh
