@@ -1,0 +1,2 @@
+1.  Running the batch experiments, in the simulations, the maximum number of cycles had to be set to a value less than 100.
+2.  Due to misbehavior encountered in RANA, regarding the collision detection, the agents are only found by the Collision module after at least a single movement has been made
