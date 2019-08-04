@@ -27,5 +27,8 @@
  * [[Extended example - Agent file]]
  * [[Extended example - Configuration file]]
 
-A. [[Todo List|Todo features]]
+A. [[Todo List|Todo features]]  
+B. [[FAQ|FAQ]]  
+C. [[Known issues | Known issues]]
+
 
