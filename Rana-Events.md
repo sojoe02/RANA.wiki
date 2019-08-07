@@ -1,4 +1,4 @@
-#Events
+# Events
 
 Any external action that the agent can perform, is called an event. Events are basically containers that hold all the relevant information required for the simulation core and the agents to interpret them correctly.  
 
