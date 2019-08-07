@@ -84,15 +84,15 @@ https://github.com/sojoe02/RANA/releases
 
 You need the [Xcode](https://developer.apple.com/xcode/) framework for compilation and debugging, and the QT5 macintosh binary (or whatever they call it these days) from here http://doc.qt.io/qt-5/osx.html.
 
-##Lua
+## Lua
 
 You can download Lua binarys from the Lua mainpage, http://www.lua.org. or compile it yourself.
 
-###Linking Lua
+### Linking Lua
 Add static linking to Lua library, by right-clicking in the .pro file. Choose **"Add External Library"** and browse to the \*.a file.
 Change the inclue directory to the files with the source files.
 
-###Add the Dynamic library
+### Add the Dynamic library
 In order to prevent Rana from crashing on launch due to a missing liblua51.dylip file do the following:
 * Go to Projects, in the side panel.
 * Then to `Run -> Run Environment -> Add`, then add **DYLD\_LIBRARY\_PATH**, and set it to the path of the liblua51.dylib file. 
