@@ -1,4 +1,4 @@
-#Agent Variables
+# Agent Variables
 
 Agents have a number of variables defined by the simulation core upon agent initialization. Some of these are static while others like position can be manipulated by the agents individually.
 
